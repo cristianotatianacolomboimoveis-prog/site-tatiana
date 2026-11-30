@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 29/11/2026 17:23:34
+   Data de Atualização: 30/11/2026 21:54:39
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -2425,7 +2425,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 2,
     "area": 129,
     "tag": "Oportunidade",
-    "desc": "Amplo apartamento em localização privilegiada no Bosque. Sala 2 ambientes; sacada com bela vista; lavabo; cozinha com armários planejados, fogão embutido e coifa; área de serviço; quarto e w.c. empregada; corredor com armário; 3 quartos, sendo 1 suíte, com armários; banheiro social e suíte com gabinete, box e espelho. Um dos quartos não possui armário. Ótimo acabamento, 2 vagas cobertas. Condom��nio com salão de festas e portaria em horário comercial. Próximo ao Estádio do Guarani e Av Princesa DOeste. Infraestrutura em comércio, transportes e serviço",
+    "desc": "Amplo apartamento em localização privilegiada no Bosque. Sala 2 ambientes; sacada com bela vista; lavabo; cozinha com armários planejados, fogão embutido e coifa; área de serviço; quarto e w.c. empregada; corredor com armário; 3 quartos, sendo 1 suíte, com armários; banheiro social e suíte com gabinete, box e espelho. Um dos quartos não possui armário. Ótimo acabamento, 2 vagas cobertas. Condomínio com salão de festas e portaria em horário comercial. Próximo ao Estádio do Guarani e Av Princesa DOeste. Infraestrutura em comércio, transportes e serviço",
     "diferenciais": [
       "Armários Planejados",
       "Área de Serviço",
