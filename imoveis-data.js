@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 07/12/2026 22:26:00
+   Data de Atualização: 08/12/2026 21:06:04
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -761,7 +761,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 1,
     "area": 61,
     "tag": "Oportunidade",
-    "desc": "Apartamento para venda ou locação reformado com 61m², apresentando 2 dormitórios, sendo 1 suíte e banheiro social em layout moderno. Este im��vel pronto para morar destaca-se pela sala integrada e cozinha com ilha, otimizando o conceito de apartamento garden ou living ampliado. Possui sacada, infraestrutura para ar-condicionado e 1 vaga de garagem coberta em localização privilegiada. Excelente oportunidade de investimento imobiliário para quem busca acabamento de alto padrão, funcionalidade e comprar apartamento novo com design contemporâneo.",
+    "desc": "Apartamento para venda ou locação reformado com 61m², apresentando 2 dormitórios, sendo 1 suíte e banheiro social em layout moderno. Este imóvel pronto para morar destaca-se pela sala integrada e cozinha com ilha, otimizando o conceito de apartamento garden ou living ampliado. Possui sacada, infraestrutura para ar-condicionado e 1 vaga de garagem coberta em localização privilegiada. Excelente oportunidade de investimento imobiliário para quem busca acabamento de alto padrão, funcionalidade e comprar apartamento novo com design contemporâneo.",
     "diferenciais": [
       "Armários Planejados",
       "Varanda / Terraço",
@@ -2322,7 +2322,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 1,
     "area": 46,
     "tag": "Oportunidade",
-    "desc": "Apartamento com 1 dormitório à venda, 46 m² por R$ 488.000 - Cambuí - Campinas/SP. Oportunidade para investidor, o imóvel está alugado. Sala para 2 ambientes; sacada com ponto grill; cozinha americana com armários planejados e fogão; área de serviço; suíte com armário e ar condicionado; banheiro com gabinete, box e espelho. Andar alto. O Setin Home & Life Cambuí é um empreendimento diferenciado, com as ��reas comuns finamente decoradas. Piscinas adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, hall de entrada, mini mercado e solarium. Portaria 24h, manobrista 24h. Excelente localização, entre Cambuí, Centro e Guanabara. Fácil acesso ao transporte público, comércio e serviços. Entre em contato para informações!",
+    "desc": "Apartamento com 1 dormitório à venda, 46 m² por R$ 488.000 - Cambuí - Campinas/SP. Oportunidade para investidor, o imóvel está alugado. Sala para 2 ambientes; sacada com ponto grill; cozinha americana com armários planejados e fogão; área de serviço; suíte com armário e ar condicionado; banheiro com gabinete, box e espelho. Andar alto. O Setin Home & Life Cambuí é um empreendimento diferenciado, com as áreas comuns finamente decoradas. Piscinas adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, hall de entrada, mini mercado e solarium. Portaria 24h, manobrista 24h. Excelente localização, entre Cambuí, Centro e Guanabara. Fácil acesso ao transporte público, comércio e serviços. Entre em contato para informações!",
     "diferenciais": [
       "Ar Condicionado",
       "Churrasqueira",
