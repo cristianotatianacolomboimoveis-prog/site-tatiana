@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 09/12/2026 23:51:35
+   Data de Atualização: 11/12/2026 02:16:08
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
