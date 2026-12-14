@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 13/12/2026 00:49:27
+   Data de Atualização: 14/12/2026 00:26:52
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -7274,7 +7274,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 1,
     "area": 88,
     "tag": "Oportunidade",
-    "desc": "Localizado no coração do Cambuí, na Rua Doutor José Inocêncio de Campos, o Edifício Tarumã oferece praticidade, segurança e excelente infraestrutura. O apartamento anunciado foi totalmente reformado, apresentando acabamento moderno, porcelanato em todos os pisos, ar-condicionado e um projeto interno pensado para conforto e funcionalidade. Com 88,80 m², o imóvel conta com três dormitórios, dois banheiros e uma vaga de garagem. Os ambientes são bem distribuídos, com ótima entrada de luz natural e ventilação. Além disso, o apartamento possui sistema de automação, trazendo mais praticidade ao dia a dia. O condomínio é bem cuidado e fica em uma das regiões mais valorizadas de Campinas, com fácil acesso a cafés, restaurantes, serviços, escolas e áreas de lazer do bairro. Um im��vel ideal para quem busca morar no Cambuí com estilo, modernidade e conveniência. Agende já sua visita!",
+    "desc": "Localizado no coração do Cambuí, na Rua Doutor José Inocêncio de Campos, o Edifício Tarumã oferece praticidade, segurança e excelente infraestrutura. O apartamento anunciado foi totalmente reformado, apresentando acabamento moderno, porcelanato em todos os pisos, ar-condicionado e um projeto interno pensado para conforto e funcionalidade. Com 88,80 m², o imóvel conta com três dormitórios, dois banheiros e uma vaga de garagem. Os ambientes são bem distribuídos, com ótima entrada de luz natural e ventilação. Além disso, o apartamento possui sistema de automação, trazendo mais praticidade ao dia a dia. O condomínio é bem cuidado e fica em uma das regiões mais valorizadas de Campinas, com fácil acesso a cafés, restaurantes, serviços, escolas e áreas de lazer do bairro. Um imóvel ideal para quem busca morar no Cambuí com estilo, modernidade e conveniência. Agende já sua visita!",
     "diferenciais": [
       "Ar Condicionado",
       "Área de Serviço"
