@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 14/12/2026 00:26:52
+   Data de Atualização: 15/12/2026 06:01:33
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -1287,52 +1287,6 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 23,
-    "codigo": "AP0598",
-    "nome": "Apartamento no Cambuí",
-    "bairro": "Cambuí",
-    "tipo": "apartamento",
-    "finalidade": "aluguel",
-    "preco": 3950,
-    "condominio": 836.9,
-    "tipoOferta": "1",
-    "quartos": 1,
-    "suites": 0,
-    "salas": 2,
-    "banheiros": 1,
-    "vagas": 1,
-    "area": 47,
-    "tag": "Oportunidade",
-    "desc": "Ótimo apartamento para locação no Unic Cambuí. Apartamento semimobiliado, Possui 1 quarto com armário, bancada escritório, ar-condicionado. Sala 2 ambientes com rack e cortina. Sacada com pia com ponto grill e gabinete. Cozinha planejada com cooktop e geladeira. Área de serviço. Banheiro com gabinete, boxe e espelho. Pronto para morar! 1 vaga de garagem no subsolo. Condomínio com portaria, piscina, fitness, espaço gourmet e churrasqueira com forno de pizza. Localização privilegiada com toda infraestrutura de comércio e serviços ao redor, ao lado da Pizzaria Bráz. Entre em contato e agende uma visita!",
-    "diferenciais": [
-      "Ar Condicionado",
-      "Churrasqueira",
-      "Piscina",
-      "Armários Planejados",
-      "Área de Serviço",
-      "Varanda / Terraço",
-      "Academia / Fitness"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/542ff6af1b87c7a489ce6ed5c3704fc3.jpg",
-      "https://images.ingaiasites.com.br/852580ead154ef38b9a0126a704ff06f.jpg",
-      "https://images.ingaiasites.com.br/940d715dc8d52b489bd7395e66cfdef9.jpg",
-      "https://images.ingaiasites.com.br/bea232e92ad4a8935276551b0d71c24d.jpg",
-      "https://images.ingaiasites.com.br/48c6ebd385a28fa5157cd3c8f3b05dcb.jpg",
-      "https://images.ingaiasites.com.br/875e7003613c08cb32c6ac09608217fa.jpg",
-      "https://images.ingaiasites.com.br/76ec6cfe6788b0aca255a5dd12b674c0.jpg",
-      "https://images.ingaiasites.com.br/6a74ca2dbb6058861a14263e285ad081.jpg",
-      "https://images.ingaiasites.com.br/70214e0caf8851470ad0c0c5cc69926b.jpg",
-      "https://images.ingaiasites.com.br/023ff5ca11aa6bf86bb6a5fe0a33e322.jpg",
-      "https://images.ingaiasites.com.br/226d479ba9589c4ad8b2268df8aa3ff5.jpg",
-      "https://images.ingaiasites.com.br/a64706d582e54401383563a388c9a0ca.jpg",
-      "https://images.ingaiasites.com.br/8940c7535e9a768db07b86552dc9d4be.jpg",
-      "https://images.ingaiasites.com.br/ce82eab34a263cbf83cc7ebf9e67fc23.jpg",
-      "https://images.ingaiasites.com.br/CzBZvCycalzzTDwZ3c3kkFLFw5xVDJ33.jpg",
-      "https://images.ingaiasites.com.br/f1sWieV2vkV3qkK33qY4vg6jVNQcsyAa.jpg"
-    ]
-  },
-  {
-    "id": 24,
     "codigo": "AP0616",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1399,7 +1353,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 25,
+    "id": 24,
     "codigo": "AP0523",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1473,7 +1427,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 26,
+    "id": 25,
     "codigo": "LO0001",
     "nome": "Loja/Salão no Swiss Park",
     "bairro": "Swiss Park",
@@ -1502,6 +1456,46 @@ const IMOVEIS_DATABASE = [
       "https://images.ingaiasites.com.br/51a71fe6b95269c66213d4eab96cac9e.jpg",
       "https://images.ingaiasites.com.br/7028027f8c86b41fe016df1b553d5818.jpg",
       "https://images.ingaiasites.com.br/3c21b516a5239b1299cb994d623b8d79.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "codigo": "SA0078",
+    "nome": "Conjunto Comercial/sala no Centro",
+    "bairro": "Centro",
+    "tipo": "apartamento",
+    "finalidade": "compra",
+    "preco": 280000,
+    "condominio": 700,
+    "tipoOferta": "1",
+    "quartos": 0,
+    "suites": 0,
+    "salas": 0,
+    "banheiros": 1,
+    "vagas": 1,
+    "area": 36,
+    "tag": "Oportunidade",
+    "desc": "Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!",
+    "diferenciais": [
+      "Varanda / Terraço"
+    ],
+    "imagens": [
+      "https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg",
+      "https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg",
+      "https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg",
+      "https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg",
+      "https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg",
+      "https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg",
+      "https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg",
+      "https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg",
+      "https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg",
+      "https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg",
+      "https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg",
+      "https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg",
+      "https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg",
+      "https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg",
+      "https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg",
+      "https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg"
     ]
   },
   {
@@ -1647,7 +1641,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 1,
     "area": 65,
     "tag": "Oportunidade",
-    "desc": "Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte público, comércio e serviços. Agende sua visita!",
+    "desc": "Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte p��blico, comércio e serviços. Agende sua visita!",
     "diferenciais": [
       "Churrasqueira",
       "Piscina",
@@ -1735,46 +1729,6 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 31,
-    "codigo": "SA0078",
-    "nome": "Conjunto Comercial/sala no Centro",
-    "bairro": "Centro",
-    "tipo": "apartamento",
-    "finalidade": "compra",
-    "preco": 280000,
-    "condominio": 700,
-    "tipoOferta": "1",
-    "quartos": 0,
-    "suites": 0,
-    "salas": 0,
-    "banheiros": 1,
-    "vagas": 1,
-    "area": 36,
-    "tag": "Oportunidade",
-    "desc": "Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!",
-    "diferenciais": [
-      "Varanda / Terraço"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg",
-      "https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg",
-      "https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg",
-      "https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg",
-      "https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg",
-      "https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg",
-      "https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg",
-      "https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg",
-      "https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg",
-      "https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg",
-      "https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg",
-      "https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg",
-      "https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg",
-      "https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg",
-      "https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg",
-      "https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg"
-    ]
-  },
-  {
-    "id": 32,
     "codigo": "AP0637",
     "nome": "Apartamento no Vila Nova",
     "bairro": "Vila Nova",
@@ -1825,7 +1779,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 33,
+    "id": 32,
     "codigo": "PH0001",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1910,7 +1864,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 34,
+    "id": 33,
     "codigo": "CO0028",
     "nome": "Apartamento no Fazenda São Quirino",
     "bairro": "Fazenda São Quirino",
@@ -1991,7 +1945,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 35,
+    "id": 34,
     "codigo": "AP0663",
     "nome": "Apartamento no Taquaral",
     "bairro": "Taquaral",
@@ -2067,7 +2021,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 36,
+    "id": 35,
     "codigo": "SA0087",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -2105,7 +2059,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 37,
+    "id": 36,
     "codigo": "AP0694",
     "nome": "Apartamento no Ponte Preta",
     "bairro": "Ponte Preta",
@@ -2164,7 +2118,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 38,
+    "id": 37,
     "codigo": "AP0704",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2241,7 +2195,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 39,
+    "id": 38,
     "codigo": "AP0724",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2306,7 +2260,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 40,
+    "id": 39,
     "codigo": "AP0756",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2369,7 +2323,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 41,
+    "id": 40,
     "codigo": "SA0095",
     "nome": "Conjunto Comercial/sala no Cambuí",
     "bairro": "Cambuí",
@@ -2409,7 +2363,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 42,
+    "id": 41,
     "codigo": "SA0102",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -2449,7 +2403,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 43,
+    "id": 42,
     "codigo": "AP0780",
     "nome": "Apartamento no Bosque",
     "bairro": "Bosque",
@@ -2503,7 +2457,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 44,
+    "id": 43,
     "codigo": "SA0104",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -2546,7 +2500,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 45,
+    "id": 44,
     "codigo": "AP0786",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2579,7 +2533,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 46,
+    "id": 45,
     "codigo": "AP0785",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2618,7 +2572,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 47,
+    "id": 46,
     "codigo": "AP0784",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2651,7 +2605,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 48,
+    "id": 47,
     "codigo": "CH0007",
     "nome": "Chácara no Parque Valinhos",
     "bairro": "Parque Valinhos",
@@ -2752,7 +2706,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 49,
+    "id": 48,
     "codigo": "CA0069",
     "nome": "Casa de Condomínio no Swiss Park",
     "bairro": "Swiss Park",
@@ -2856,7 +2810,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 50,
+    "id": 49,
     "codigo": "CO0024",
     "nome": "Apartamento no Jardim Proença",
     "bairro": "Jardim Proença",
@@ -2924,7 +2878,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 51,
+    "id": 50,
     "codigo": "AP0886",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2988,7 +2942,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 52,
+    "id": 51,
     "codigo": "SA0119",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3024,7 +2978,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 53,
+    "id": 52,
     "codigo": "SA0120",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3061,7 +3015,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 54,
+    "id": 53,
     "codigo": "AP0914",
     "nome": "Apartamento no Sao Bernado",
     "bairro": "Sao Bernado",
@@ -3104,7 +3058,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 55,
+    "id": 54,
     "codigo": "FL0002",
     "nome": "Flat no Alphaville",
     "bairro": "Alphaville",
@@ -3145,7 +3099,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 56,
+    "id": 55,
     "codigo": "CO0027",
     "nome": "Apartamento no Parque da Hípica",
     "bairro": "Parque da Hípica",
@@ -3194,7 +3148,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 57,
+    "id": 56,
     "codigo": "AP0923",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -3256,7 +3210,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 58,
+    "id": 57,
     "codigo": "AP0924",
     "nome": "Apartamento no Vila Progresso",
     "bairro": "Vila Progresso",
@@ -3295,7 +3249,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 59,
+    "id": 58,
     "codigo": "SA0122",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -3338,7 +3292,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 60,
+    "id": 59,
     "codigo": "CJ0001",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3393,7 +3347,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 61,
+    "id": 60,
     "codigo": "CA0084",
     "nome": "Casa Padrão no Vila Jequitibás",
     "bairro": "Vila Jequitibás",
@@ -3445,7 +3399,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 62,
+    "id": 61,
     "codigo": "AP0955",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -3512,7 +3466,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 63,
+    "id": 62,
     "codigo": "SA0130",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3549,7 +3503,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 64,
+    "id": 63,
     "codigo": "SA0135",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3586,7 +3540,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 65,
+    "id": 64,
     "codigo": "SA0134",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3616,7 +3570,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 66,
+    "id": 65,
     "codigo": "SA0131",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3646,7 +3600,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 67,
+    "id": 66,
     "codigo": "SA0133",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3675,7 +3629,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 68,
+    "id": 67,
     "codigo": "SA0132",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -3705,7 +3659,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 69,
+    "id": 68,
     "codigo": "TE0027",
     "nome": "Loteamento/Condomínio no Fazenda Santa Cândida",
     "bairro": "Fazenda Santa Cândida",
@@ -3735,69 +3689,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 70,
-    "codigo": "AP0970",
-    "nome": "Apartamento no Cambuí",
-    "bairro": "Cambuí",
-    "tipo": "apartamento",
-    "finalidade": "aluguel",
-    "preco": 2700,
-    "condominio": 720,
-    "tipoOferta": "1",
-    "quartos": 1,
-    "suites": 0,
-    "salas": 1,
-    "banheiros": 1,
-    "vagas": 1,
-    "area": 46,
-    "tag": "Oportunidade",
-    "desc": "Apartamento com 2 dormitórios para alugar, 46 m² por R$ 3.561/mês - Cambuí - Campinas/SP. Apartamento no Setin Home & Life, com 1 suíte, sala, cozinha com armários, área de serviço e varanda. 1 Vaga de garagem coberta. O Setin Home & Life Cambuí é um empreendimento diferenciado, com as áreas comuns finamente decoradas. Entregue em 2015. Piscinas adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, e mini mercado. Portaria 24h e manobrista 24h. Excelente localização, entre Cambuí, Centro e Guanabara. Fácil acesso ao transporte público, comércio e serviços. Agenda sua visita!!",
-    "diferenciais": [
-      "Ar Condicionado",
-      "Piscina",
-      "Sauna",
-      "Armários Planejados",
-      "Área de Serviço",
-      "Varanda / Terraço",
-      "Academia / Fitness"
-    ],
-    "imagens": [
-      "https://imgs.kenlo.io/shorten/1d5575b56362958d09b7ed84.jpg",
-      "https://imgs.kenlo.io/shorten/9a1368b36133326869c9c1cc.jpg",
-      "https://imgs.kenlo.io/shorten/11141eda3f10300f64df7611.jpg",
-      "https://imgs.kenlo.io/shorten/23b5fe3d390844f1fd31c238.jpg",
-      "https://imgs.kenlo.io/shorten/fa0dadce1bf96340137bee50.jpg",
-      "https://imgs.kenlo.io/shorten/3a9db4f4b621bb4792cca919.jpg",
-      "https://imgs.kenlo.io/shorten/e9771644eafece7eb9e31d6c.jpg",
-      "https://imgs.kenlo.io/shorten/96ef93e82465be503e0bf41b.jpg",
-      "https://imgs.kenlo.io/shorten/7c4cad4e46bc3be9a9311e19.jpg",
-      "https://imgs.kenlo.io/shorten/070dbe7f208ed5a648467ddb.jpg",
-      "https://imgs.kenlo.io/shorten/c4dd14f3c456f84791bca0e6.jpg",
-      "https://imgs.kenlo.io/shorten/e4b3d8b2d81a8046d741e930.jpg",
-      "https://imgs.kenlo.io/shorten/8c9a9c484fc2dc2405ccb938.jpg",
-      "https://images.ingaiasites.com.br/8c310392568ba8ea02220486b2bf9eb9.jpg",
-      "https://images.ingaiasites.com.br/b0810bd02770a259fda9e57ac058fa5a.jpg",
-      "https://images.ingaiasites.com.br/d21363806c1c0f8ad4e53421649d4cc8.jpg",
-      "https://images.ingaiasites.com.br/0f8c5815a1a519ccd480eb0196d4b9a1.jpg",
-      "https://images.ingaiasites.com.br/6e13538a2a9818343a7030c1bb94106b.jpg",
-      "https://images.ingaiasites.com.br/f6bd470ec701225fe21d076c6e34a8cc.jpg",
-      "https://images.ingaiasites.com.br/8649d2fbcf28c9fd8ae9740d3cbb7b6e.jpg",
-      "https://images.ingaiasites.com.br/1921b359a1814caa1365c41410030ded.jpg",
-      "https://images.ingaiasites.com.br/80bdba711b0847e19f7d400d7d0172bc.jpg",
-      "https://images.ingaiasites.com.br/fc69010b444dee67eac672c59d322ba4.jpg",
-      "https://images.ingaiasites.com.br/2c0ac6188cb2defedae707279a52223c.jpg",
-      "https://images.ingaiasites.com.br/ac1c6f33145707298c8923cb9048ed80.jpg",
-      "https://images.ingaiasites.com.br/7ec8e1ba1aedfa6565dcf5f7b541694f.jpg",
-      "https://images.ingaiasites.com.br/3e77cee56f0af2083fdd5b58d1333985.jpg",
-      "https://images.ingaiasites.com.br/01c7ab1acb6685251c9b9266f32c6f92.jpg",
-      "https://images.ingaiasites.com.br/77c3c8677ab682dc8f631ce6150ce673.jpg",
-      "https://images.ingaiasites.com.br/4ba2511d42fa532e15d40119c831eeaa.jpg",
-      "https://images.ingaiasites.com.br/6a49bf34a47c3301c7342bcafcc377f6.jpg",
-      "https://images.ingaiasites.com.br/bdbf26a505c7bcd1e203a7ba58922134.jpg"
-    ]
-  },
-  {
-    "id": 71,
+    "id": 69,
     "codigo": "CO0029",
     "nome": "Apartamento no Vila Brandina",
     "bairro": "Vila Brandina",
@@ -3901,7 +3793,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 72,
+    "id": 70,
     "codigo": "SO0073",
     "nome": "Casa de Condomínio no Chácara das Nações",
     "bairro": "Chácara das Nações",
@@ -3990,7 +3882,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 73,
+    "id": 71,
     "codigo": "CA0098",
     "nome": "Casa Padrão no São Bernardo",
     "bairro": "São Bernardo",
@@ -4040,7 +3932,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 74,
+    "id": 72,
     "codigo": "AP1017",
     "nome": "Apartamento no Taquaral",
     "bairro": "Taquaral",
@@ -4098,7 +3990,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 75,
+    "id": 73,
     "codigo": "CA0101",
     "nome": "Casa de Condomínio no Jardim Pari",
     "bairro": "Jardim Pari",
@@ -4166,7 +4058,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 76,
+    "id": 74,
     "codigo": "SL0003",
     "nome": "Loja/Salão no Swiss Park",
     "bairro": "Swiss Park",
@@ -4207,7 +4099,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 77,
+    "id": 75,
     "codigo": "CA0102",
     "nome": "Casa de Condomínio no Condomínio Terras do Cancioneiro",
     "bairro": "Condomínio Terras do Cancioneiro",
@@ -4266,7 +4158,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 78,
+    "id": 76,
     "codigo": "AD0008",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -4401,7 +4293,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 79,
+    "id": 77,
     "codigo": "CA0103",
     "nome": "Casa de Condomínio no Parque Brasil 500",
     "bairro": "Parque Brasil 500",
@@ -4476,7 +4368,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 80,
+    "id": 78,
     "codigo": "CA0104",
     "nome": "Casa de Condomínio no Parque Brasil 500",
     "bairro": "Parque Brasil 500",
@@ -4519,7 +4411,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 81,
+    "id": 79,
     "codigo": "SA0144",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -4561,7 +4453,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 82,
+    "id": 80,
     "codigo": "AP1032",
     "nome": "Apartamento no Residencial Parque da Fazenda",
     "bairro": "Residencial Parque da Fazenda",
@@ -4612,7 +4504,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 83,
+    "id": 81,
     "codigo": "CA0107",
     "nome": "Casa de Condomínio no Royal Garden",
     "bairro": "Royal Garden",
@@ -4654,7 +4546,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 84,
+    "id": 82,
     "codigo": "CA0111",
     "nome": "Casa de Condomínio no Parque Brasil 500",
     "bairro": "Parque Brasil 500",
@@ -4718,7 +4610,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 85,
+    "id": 83,
     "codigo": "SA0145",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -4760,7 +4652,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 86,
+    "id": 84,
     "codigo": "AP1059",
     "nome": "Apartamento no Vila Progresso",
     "bairro": "Vila Progresso",
@@ -4832,7 +4724,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 87,
+    "id": 85,
     "codigo": "AP1062",
     "nome": "Apartamento no Vila Progresso",
     "bairro": "Vila Progresso",
@@ -4893,7 +4785,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 88,
+    "id": 86,
     "codigo": "CA0115",
     "nome": "Casa de Condomínio no Alphaville",
     "bairro": "Alphaville",
@@ -4974,7 +4866,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 89,
+    "id": 87,
     "codigo": "TE0031",
     "nome": "Loteamento/Condomínio no Arborais",
     "bairro": "Arborais",
@@ -5004,7 +4896,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 90,
+    "id": 88,
     "codigo": "AP1092",
     "nome": "Apartamento no Parque Industrial",
     "bairro": "Parque Industrial",
@@ -5092,7 +4984,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 91,
+    "id": 89,
     "codigo": "AP1095",
     "nome": "Apartamento no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -5134,7 +5026,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 92,
+    "id": 90,
     "codigo": "AP1116",
     "nome": "Apartamento no Jardim Ipiranga",
     "bairro": "Jardim Ipiranga",
@@ -5186,7 +5078,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 93,
+    "id": 91,
     "codigo": "AP1120",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5253,7 +5145,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 94,
+    "id": 92,
     "codigo": "AP1126",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5321,7 +5213,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 95,
+    "id": 93,
     "codigo": "AP1130",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5376,7 +5268,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 96,
+    "id": 94,
     "codigo": "SO0074",
     "nome": "Casa de Condomínio no Alphaville",
     "bairro": "Alphaville",
@@ -5465,7 +5357,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 97,
+    "id": 95,
     "codigo": "AP1143",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5501,7 +5393,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 98,
+    "id": 96,
     "codigo": "CA0122",
     "nome": "Casa de Condomínio no Loteamento Parque dos Alecrins",
     "bairro": "Loteamento Parque dos Alecrins",
@@ -5592,7 +5484,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 99,
+    "id": 97,
     "codigo": "AP1156",
     "nome": "Apartamento no Botafogo",
     "bairro": "Botafogo",
@@ -5688,7 +5580,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 100,
+    "id": 98,
     "codigo": "CA0123",
     "nome": "Casa de Condomínio no Swiss Park",
     "bairro": "Swiss Park",
@@ -5791,7 +5683,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 101,
+    "id": 99,
     "codigo": "AP1162",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5861,7 +5753,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 102,
+    "id": 100,
     "codigo": "AP1163",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -5927,7 +5819,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 103,
+    "id": 101,
     "codigo": "CA0091",
     "nome": "Casa Padrão no Vila Lemos",
     "bairro": "Vila Lemos",
@@ -5973,7 +5865,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 104,
+    "id": 102,
     "codigo": "AP1167",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -6042,7 +5934,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 105,
+    "id": 103,
     "codigo": "AP1171",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -6111,7 +6003,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 106,
+    "id": 104,
     "codigo": "AP1177",
     "nome": "Apartamento no Swift",
     "bairro": "Swift",
@@ -6151,7 +6043,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 107,
+    "id": 105,
     "codigo": "AP1187",
     "nome": "Apartamento no Vila Progresso",
     "bairro": "Vila Progresso",
@@ -6193,7 +6085,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 108,
+    "id": 106,
     "codigo": "CA0113",
     "nome": "Casa Padrão no Parque das Universidades",
     "bairro": "Parque das Universidades",
@@ -6264,7 +6156,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 109,
+    "id": 107,
     "codigo": "AP1192",
     "nome": "Apartamento no Jardim Guanabara",
     "bairro": "Jardim Guanabara",
@@ -6309,7 +6201,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 110,
+    "id": 108,
     "codigo": "AP1199",
     "nome": "Apartamento no Nova Campinas",
     "bairro": "Nova Campinas",
@@ -6363,7 +6255,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 111,
+    "id": 109,
     "codigo": "AP1200",
     "nome": "Apartamento no Nova Campinas",
     "bairro": "Nova Campinas",
@@ -6422,7 +6314,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 112,
+    "id": 110,
     "codigo": "LJ0001",
     "nome": "Conjunto Comercial/sala no Jardim Guanabara",
     "bairro": "Jardim Guanabara",
@@ -6471,7 +6363,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 113,
+    "id": 111,
     "codigo": "CA0129",
     "nome": "Casa Comercial no Nova Campinas",
     "bairro": "Nova Campinas",
@@ -6515,7 +6407,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 114,
+    "id": 112,
     "codigo": "CA0132",
     "nome": "Casa de Condomínio no Swiss Park",
     "bairro": "Swiss Park",
@@ -6576,7 +6468,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 115,
+    "id": 113,
     "codigo": "AP1209",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -6650,7 +6542,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 116,
+    "id": 114,
     "codigo": "AP1213",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -6690,7 +6582,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 117,
+    "id": 115,
     "codigo": "AP1215",
     "nome": "Apartamento no Centro",
     "bairro": "Centro",
@@ -6723,7 +6615,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 118,
+    "id": 116,
     "codigo": "SA0155",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -6763,7 +6655,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 119,
+    "id": 117,
     "codigo": "SL0004",
     "nome": "Loja/Salão no Centro",
     "bairro": "Centro",
@@ -6791,6 +6683,96 @@ const IMOVEIS_DATABASE = [
       "https://images.ingaiasites.com.br/f551ee2e98683de05ef1e3e9307ad363.jpg",
       "https://images.ingaiasites.com.br/eaabb4b27d10494c711180c799b7e887.jpg",
       "https://images.ingaiasites.com.br/1e70817b61f910ad3a8dd349354292bc.jpg"
+    ]
+  },
+  {
+    "id": 118,
+    "codigo": "AP1220",
+    "nome": "Apartamento no Cambuí",
+    "bairro": "Cambuí",
+    "tipo": "apartamento",
+    "finalidade": "compra",
+    "preco": 1050000,
+    "condominio": 1286.85,
+    "tipoOferta": "1",
+    "quartos": 3,
+    "suites": 1,
+    "salas": 0,
+    "banheiros": 2,
+    "vagas": 2,
+    "area": 130,
+    "tag": "Destaque",
+    "desc": "Apartamento com 3 dormitórios à venda, 130 m² por R$ 1.050.000 - Cambuí - Campinas/SP. Amplo e arejado apartamento com 3 dormitórios com armários, sendo 1 suíte com closet, todos com sacada. Sala 2 ambientes para maior conforto. Cozinha planejada com design funcional. Área de serviço e despensa. Garagem com 2 vagas cobertas. Prédio conta com piscina e salão de festas, ideal para entretenimento e lazer. Localização privilegiada. Agenda já sua visita!!",
+    "diferenciais": [
+      "Armários Planejados",
+      "Área de Serviço",
+      "Varanda / Terraço",
+      "Closet"
+    ],
+    "imagens": [
+      "https://images.ingaiasites.com.br/0625cd741357d9a38e86653970aab111.jpg",
+      "https://images.ingaiasites.com.br/24a142a73fd028bc5a37892f0a7fe2e7.jpg",
+      "https://images.ingaiasites.com.br/f08744e5d59f8087e43f92f8fc53a7bb.jpg",
+      "https://images.ingaiasites.com.br/f60c8ef54761171dc59a110e21ce1a34.jpg",
+      "https://images.ingaiasites.com.br/9df98cd99d3dae79e35cd4e6ec86f778.jpg",
+      "https://images.ingaiasites.com.br/a7ce6ce8271f74dc6f07f563c5aa8b30.jpg",
+      "https://images.ingaiasites.com.br/1c457636a3bf1b7ad030b6b5b8797d0f.jpg",
+      "https://images.ingaiasites.com.br/a614b690417763836282971418b1a1a9.jpg",
+      "https://images.ingaiasites.com.br/f72387a6e285144f00841a91af133dc7.jpg",
+      "https://images.ingaiasites.com.br/5ed49a6087abb1cb12ab9073e13ad916.jpg",
+      "https://images.ingaiasites.com.br/bcf16f5812988f67284924ba344d4bf5.jpg",
+      "https://images.ingaiasites.com.br/94924334a0de40f8643e2d36daadda46.jpg",
+      "https://images.ingaiasites.com.br/6001bd13f8ef1ae7d65cb1526ab92343.jpg",
+      "https://images.ingaiasites.com.br/2b17f64511e021adf9b228aab2d085d5.jpg",
+      "https://images.ingaiasites.com.br/ecbef44bd03c88fa329615302367665c.jpg",
+      "https://images.ingaiasites.com.br/bf639d0c33d1cdd07c2fc877bf1cb7ae.jpg",
+      "https://images.ingaiasites.com.br/d5e7d2488baf9fa7450ccdbbd08ea00a.jpg",
+      "https://images.ingaiasites.com.br/cf6683775cae772108c8dd0821459900.jpg",
+      "https://images.ingaiasites.com.br/01fe7af448f73c8801e630bcf4eff40f.jpg",
+      "https://images.ingaiasites.com.br/2aa56ee919821e3ada59a9a3158eb306.jpg",
+      "https://images.ingaiasites.com.br/2b6fa9071b24ef341d61b2dc075d0ffe.jpg",
+      "https://images.ingaiasites.com.br/420642b1779b14c97b0671eb4ea4bb25.jpg",
+      "https://images.ingaiasites.com.br/1f7f6035ac2decaa5e37629b02b13312.jpg",
+      "https://images.ingaiasites.com.br/54ee466c636cbdb35730642c727b42e8.jpg",
+      "https://images.ingaiasites.com.br/a2c08c45fb0751f96273f0693d62959a.jpg",
+      "https://images.ingaiasites.com.br/3e41c9df44101fed79f80b3617c8902f.jpg",
+      "https://images.ingaiasites.com.br/13bb3e6be43fe111e7eb67b341687529.jpg",
+      "https://images.ingaiasites.com.br/1f91608821f888bd4a15b33f3b8d8702.jpg"
+    ]
+  },
+  {
+    "id": 119,
+    "codigo": "TE0033",
+    "nome": "Loteamento/Condomínio no Parque Brasil 500",
+    "bairro": "Parque Brasil 500",
+    "tipo": "apartamento",
+    "finalidade": "compra",
+    "preco": 260000,
+    "condominio": 0,
+    "tipoOferta": "1",
+    "quartos": 0,
+    "suites": 0,
+    "salas": 0,
+    "banheiros": 1,
+    "vagas": 0,
+    "area": 226,
+    "tag": "Oportunidade",
+    "desc": "Terreno no Loteamento Império do Café à venda, 226 m² por R$ 260.000 - Parque Brasil 500 - Paulínia/SP. O Império do Café é um loteamento planejado que une conforto, natureza e praticidade em uma das regiões mais valorizadas de Paulínia, cidade com o maior PIB per capita do interior paulista. Os lotes residenciais a partir de 200 m² oferecem o espaço ideal para construir o lar dos sonhos, em um ambiente tranquilo e com infraestrutura completa: rede elétrica, água, gás encanado, esgoto, drenagem pluvial, pavimentação asfáltica e portaria com segurança 24h. O empreendimento conta ainda com clube exclusivo, piscinas, academia, brinquedoteca, salão de festas, quadras esportivas, beach tennis, horta, pomar, redário e amplas áreas verdes que totalizam mais de 139 mil m². Com localização privilegiada, próximo às principais avenidas e à Rodovia Anhanguera, o Império do Café oferece toda a conveniência da cidade com o bem-estar e a qualidade de vida do campo o lugar perfeito para viver o sabor intenso da felicidade. Previsão de entrega para Julho de 2026, sujeito a alteração.",
+    "diferenciais": [
+      "Armários Planejados",
+      "Academia / Fitness",
+      "Quadra Esportiva"
+    ],
+    "imagens": [
+      "https://images.ingaiasites.com.br/94c1730c0bf54205ca36567aea81add8.jpg",
+      "https://images.ingaiasites.com.br/e98e1161317a1ed3d68f3b0fd6feb40b.jpg",
+      "https://images.ingaiasites.com.br/3e1fcf7362668af8b5d6faea05e8c06f.jpg",
+      "https://images.ingaiasites.com.br/50045d9ec2b9b46650ff4df354860535.jpg",
+      "https://images.ingaiasites.com.br/d523a8a9cac19585d52d189c6f6e72c9.jpg",
+      "https://images.ingaiasites.com.br/759e1dc5b1806dbd34d680946c11bef4.jpg",
+      "https://images.ingaiasites.com.br/411bfa583db35adb21e7131b0edc21e5.jpg",
+      "https://images.ingaiasites.com.br/5d90a66b307147bb171ecbf09db3209d.jpg",
+      "https://images.ingaiasites.com.br/2a5b89605dc7a8a75bc2100213a9fc61.jpg"
     ]
   },
   {
@@ -7132,96 +7114,6 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 127,
-    "codigo": "AP1220",
-    "nome": "Apartamento no Cambuí",
-    "bairro": "Cambuí",
-    "tipo": "apartamento",
-    "finalidade": "compra",
-    "preco": 1050000,
-    "condominio": 1286.85,
-    "tipoOferta": "1",
-    "quartos": 3,
-    "suites": 1,
-    "salas": 0,
-    "banheiros": 2,
-    "vagas": 2,
-    "area": 130,
-    "tag": "Destaque",
-    "desc": "Apartamento com 3 dormitórios à venda, 130 m² por R$ 1.050.000 - Cambuí - Campinas/SP. Amplo e arejado apartamento com 3 dormitórios com armários, sendo 1 suíte com closet, todos com sacada. Sala 2 ambientes para maior conforto. Cozinha planejada com design funcional. Área de serviço e despensa. Garagem com 2 vagas cobertas. Prédio conta com piscina e salão de festas, ideal para entretenimento e lazer. Localização privilegiada. Agenda já sua visita!!",
-    "diferenciais": [
-      "Armários Planejados",
-      "Área de Serviço",
-      "Varanda / Terraço",
-      "Closet"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/0625cd741357d9a38e86653970aab111.jpg",
-      "https://images.ingaiasites.com.br/24a142a73fd028bc5a37892f0a7fe2e7.jpg",
-      "https://images.ingaiasites.com.br/f08744e5d59f8087e43f92f8fc53a7bb.jpg",
-      "https://images.ingaiasites.com.br/f60c8ef54761171dc59a110e21ce1a34.jpg",
-      "https://images.ingaiasites.com.br/9df98cd99d3dae79e35cd4e6ec86f778.jpg",
-      "https://images.ingaiasites.com.br/a7ce6ce8271f74dc6f07f563c5aa8b30.jpg",
-      "https://images.ingaiasites.com.br/1c457636a3bf1b7ad030b6b5b8797d0f.jpg",
-      "https://images.ingaiasites.com.br/a614b690417763836282971418b1a1a9.jpg",
-      "https://images.ingaiasites.com.br/f72387a6e285144f00841a91af133dc7.jpg",
-      "https://images.ingaiasites.com.br/5ed49a6087abb1cb12ab9073e13ad916.jpg",
-      "https://images.ingaiasites.com.br/bcf16f5812988f67284924ba344d4bf5.jpg",
-      "https://images.ingaiasites.com.br/94924334a0de40f8643e2d36daadda46.jpg",
-      "https://images.ingaiasites.com.br/6001bd13f8ef1ae7d65cb1526ab92343.jpg",
-      "https://images.ingaiasites.com.br/2b17f64511e021adf9b228aab2d085d5.jpg",
-      "https://images.ingaiasites.com.br/ecbef44bd03c88fa329615302367665c.jpg",
-      "https://images.ingaiasites.com.br/bf639d0c33d1cdd07c2fc877bf1cb7ae.jpg",
-      "https://images.ingaiasites.com.br/d5e7d2488baf9fa7450ccdbbd08ea00a.jpg",
-      "https://images.ingaiasites.com.br/cf6683775cae772108c8dd0821459900.jpg",
-      "https://images.ingaiasites.com.br/01fe7af448f73c8801e630bcf4eff40f.jpg",
-      "https://images.ingaiasites.com.br/2aa56ee919821e3ada59a9a3158eb306.jpg",
-      "https://images.ingaiasites.com.br/2b6fa9071b24ef341d61b2dc075d0ffe.jpg",
-      "https://images.ingaiasites.com.br/420642b1779b14c97b0671eb4ea4bb25.jpg",
-      "https://images.ingaiasites.com.br/1f7f6035ac2decaa5e37629b02b13312.jpg",
-      "https://images.ingaiasites.com.br/54ee466c636cbdb35730642c727b42e8.jpg",
-      "https://images.ingaiasites.com.br/a2c08c45fb0751f96273f0693d62959a.jpg",
-      "https://images.ingaiasites.com.br/3e41c9df44101fed79f80b3617c8902f.jpg",
-      "https://images.ingaiasites.com.br/13bb3e6be43fe111e7eb67b341687529.jpg",
-      "https://images.ingaiasites.com.br/1f91608821f888bd4a15b33f3b8d8702.jpg"
-    ]
-  },
-  {
-    "id": 128,
-    "codigo": "TE0033",
-    "nome": "Loteamento/Condomínio no Parque Brasil 500",
-    "bairro": "Parque Brasil 500",
-    "tipo": "apartamento",
-    "finalidade": "compra",
-    "preco": 260000,
-    "condominio": 0,
-    "tipoOferta": "1",
-    "quartos": 0,
-    "suites": 0,
-    "salas": 0,
-    "banheiros": 1,
-    "vagas": 0,
-    "area": 226,
-    "tag": "Oportunidade",
-    "desc": "Terreno no Loteamento Império do Café à venda, 226 m² por R$ 260.000 - Parque Brasil 500 - Paulínia/SP. O Império do Café é um loteamento planejado que une conforto, natureza e praticidade em uma das regiões mais valorizadas de Paulínia, cidade com o maior PIB per capita do interior paulista. Os lotes residenciais a partir de 200 m² oferecem o espaço ideal para construir o lar dos sonhos, em um ambiente tranquilo e com infraestrutura completa: rede elétrica, água, gás encanado, esgoto, drenagem pluvial, pavimentação asfáltica e portaria com segurança 24h. O empreendimento conta ainda com clube exclusivo, piscinas, academia, brinquedoteca, salão de festas, quadras esportivas, beach tennis, horta, pomar, redário e amplas áreas verdes que totalizam mais de 139 mil m². Com localização privilegiada, próximo às principais avenidas e à Rodovia Anhanguera, o Império do Café oferece toda a conveniência da cidade com o bem-estar e a qualidade de vida do campo o lugar perfeito para viver o sabor intenso da felicidade. Previsão de entrega para Julho de 2026, sujeito a alteração.",
-    "diferenciais": [
-      "Armários Planejados",
-      "Academia / Fitness",
-      "Quadra Esportiva"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/94c1730c0bf54205ca36567aea81add8.jpg",
-      "https://images.ingaiasites.com.br/e98e1161317a1ed3d68f3b0fd6feb40b.jpg",
-      "https://images.ingaiasites.com.br/3e1fcf7362668af8b5d6faea05e8c06f.jpg",
-      "https://images.ingaiasites.com.br/50045d9ec2b9b46650ff4df354860535.jpg",
-      "https://images.ingaiasites.com.br/d523a8a9cac19585d52d189c6f6e72c9.jpg",
-      "https://images.ingaiasites.com.br/759e1dc5b1806dbd34d680946c11bef4.jpg",
-      "https://images.ingaiasites.com.br/411bfa583db35adb21e7131b0edc21e5.jpg",
-      "https://images.ingaiasites.com.br/5d90a66b307147bb171ecbf09db3209d.jpg",
-      "https://images.ingaiasites.com.br/2a5b89605dc7a8a75bc2100213a9fc61.jpg"
-    ]
-  },
-  {
-    "id": 129,
     "codigo": "AP1231",
     "nome": "Apartamento no Nova Campinas",
     "bairro": "Nova Campinas",
@@ -7258,7 +7150,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 130,
+    "id": 128,
     "codigo": "AP1232",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -7302,7 +7194,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 131,
+    "id": 129,
     "codigo": "SA0156",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -7339,7 +7231,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 132,
+    "id": 130,
     "codigo": "AP1244",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -7379,7 +7271,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 133,
+    "id": 131,
     "codigo": "AP1246",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -7443,7 +7335,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 134,
+    "id": 132,
     "codigo": "CA0138",
     "nome": "Casa de Condomínio no Jardim Pari",
     "bairro": "Jardim Pari",
@@ -7523,7 +7415,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 135,
+    "id": 133,
     "codigo": "AP1253",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -7560,7 +7452,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 136,
+    "id": 134,
     "codigo": "KN0009",
     "nome": "Kitchenette/Conjugados no Centro",
     "bairro": "Centro",
@@ -7596,7 +7488,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 137,
+    "id": 135,
     "codigo": "TE0034",
     "nome": "Loteamento/Condomínio no Residencial Jatibela",
     "bairro": "Residencial Jatibela",
@@ -7637,7 +7529,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 138,
+    "id": 136,
     "codigo": "AP1265",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -7689,7 +7581,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 139,
+    "id": 137,
     "codigo": "AP1267",
     "nome": "Apartamento no Jardim Flamboyant",
     "bairro": "Jardim Flamboyant",
@@ -7732,7 +7624,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 140,
+    "id": 138,
     "codigo": "SA0157",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -7764,7 +7656,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 141,
+    "id": 139,
     "codigo": "SA0158",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -7806,7 +7698,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 142,
+    "id": 140,
     "codigo": "SA0159",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -7839,7 +7731,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 143,
+    "id": 141,
     "codigo": "SA0160",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -7886,7 +7778,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 144,
+    "id": 142,
     "codigo": "AP1270",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -7945,7 +7837,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 145,
+    "id": 143,
     "codigo": "CA0139",
     "nome": "Casa Comercial no Jardim Planalto de Viracopos",
     "bairro": "Jardim Planalto de Viracopos",
@@ -7980,7 +7872,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 146,
+    "id": 144,
     "codigo": "CA0140",
     "nome": "Casa de Condomínio no Fazenda da Grama",
     "bairro": "Fazenda da Grama",
@@ -8078,7 +7970,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 147,
+    "id": 145,
     "codigo": "AP1273",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8137,7 +8029,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 148,
+    "id": 146,
     "codigo": "AP1275",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8207,7 +8099,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 149,
+    "id": 147,
     "codigo": "CO0031",
     "nome": "Apartamento no Jardim Nova Europa",
     "bairro": "Jardim Nova Europa",
@@ -8282,7 +8174,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 150,
+    "id": 148,
     "codigo": "AP1277",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8347,7 +8239,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 151,
+    "id": 149,
     "codigo": "CA0143",
     "nome": "Casa de Condomínio no Sousas",
     "bairro": "Sousas",
@@ -8444,7 +8336,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 152,
+    "id": 150,
     "codigo": "SA0164",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -8477,7 +8369,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 153,
+    "id": 151,
     "codigo": "SA0165",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -8512,7 +8404,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 154,
+    "id": 152,
     "codigo": "SA0167",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -8558,7 +8450,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 155,
+    "id": 153,
     "codigo": "AP1286",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -8599,7 +8491,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 156,
+    "id": 154,
     "codigo": "AP1287",
     "nome": "Apartamento no Centro",
     "bairro": "Centro",
@@ -8636,7 +8528,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 157,
+    "id": 155,
     "codigo": "AP1288",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8687,7 +8579,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 158,
+    "id": 156,
     "codigo": "AP1289",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8738,7 +8630,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 159,
+    "id": 157,
     "codigo": "AP1290",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8789,7 +8681,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 160,
+    "id": 158,
     "codigo": "AP1291",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -8838,7 +8730,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 161,
+    "id": 159,
     "codigo": "AP1292",
     "nome": "Apartamento no Vila Nova",
     "bairro": "Vila Nova",
@@ -8882,7 +8774,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 162,
+    "id": 160,
     "codigo": "CA0144",
     "nome": "Casa de Condomínio no Sousas",
     "bairro": "Sousas",
@@ -8992,7 +8884,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 163,
+    "id": 161,
     "codigo": "CA0145",
     "nome": "Casa de Condomínio no Sousas",
     "bairro": "Sousas",
@@ -9106,7 +8998,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 164,
+    "id": 162,
     "codigo": "CA0146",
     "nome": "Casa de Condomínio no Loteamento Residencial Entre Verdes (Sousas)",
     "bairro": "Loteamento Residencial Entre Verdes (Sousas)",
@@ -9196,7 +9088,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 165,
+    "id": 163,
     "codigo": "AP1294",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -9263,7 +9155,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 166,
+    "id": 164,
     "codigo": "CA0147",
     "nome": "Casa Comercial no Bosque",
     "bairro": "Bosque",
@@ -9300,7 +9192,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 167,
+    "id": 165,
     "codigo": "AP1300",
     "nome": "Apartamento no Vila João Jorge",
     "bairro": "Vila João Jorge",
@@ -9336,7 +9228,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 168,
+    "id": 166,
     "codigo": "AP1301",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -9399,7 +9291,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 169,
+    "id": 167,
     "codigo": "AP1299",
     "nome": "Apartamento no Botafogo",
     "bairro": "Botafogo",
@@ -9483,7 +9375,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 170,
+    "id": 168,
     "codigo": "SA0170",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -9524,7 +9416,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 171,
+    "id": 169,
     "codigo": "AP1305",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -9587,7 +9479,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 172,
+    "id": 170,
     "codigo": "AP1306",
     "nome": "Apartamento no Taquaral",
     "bairro": "Taquaral",
@@ -9639,7 +9531,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 173,
+    "id": 171,
     "codigo": "SA0171",
     "nome": "Conjunto Comercial/sala no Cambuí",
     "bairro": "Cambuí",
@@ -9675,7 +9567,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 174,
+    "id": 172,
     "codigo": "AP1308",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9713,7 +9605,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 175,
+    "id": 173,
     "codigo": "AP1307",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9749,7 +9641,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 176,
+    "id": 174,
     "codigo": "AP1309",
     "nome": "Apartamento no Jardim Brasil",
     "bairro": "Jardim Brasil",
@@ -9819,7 +9711,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 177,
+    "id": 175,
     "codigo": "AP1310",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9853,7 +9745,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 178,
+    "id": 176,
     "codigo": "AP1311",
     "nome": "Apartamento no Bonfim",
     "bairro": "Bonfim",
@@ -9899,7 +9791,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 179,
+    "id": 177,
     "codigo": "AP1312",
     "nome": "Apartamento no Centro",
     "bairro": "Centro",

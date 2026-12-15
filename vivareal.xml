@@ -1400,57 +1400,6 @@
     <Listing>
       <ListingID>23</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
-      <TransactionType>For Rent</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0598</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/542ff6af1b87c7a489ce6ed5c3704fc3.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/852580ead154ef38b9a0126a704ff06f.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/940d715dc8d52b489bd7395e66cfdef9.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/bea232e92ad4a8935276551b0d71c24d.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/48c6ebd385a28fa5157cd3c8f3b05dcb.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/875e7003613c08cb32c6ac09608217fa.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/76ec6cfe6788b0aca255a5dd12b674c0.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/6a74ca2dbb6058861a14263e285ad081.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/70214e0caf8851470ad0c0c5cc69926b.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/023ff5ca11aa6bf86bb6a5fe0a33e322.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/226d479ba9589c4ad8b2268df8aa3ff5.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/a64706d582e54401383563a388c9a0ca.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/8940c7535e9a768db07b86552dc9d4be.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/ce82eab34a263cbf83cc7ebf9e67fc23.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/CzBZvCycalzzTDwZ3c3kkFLFw5xVDJ33.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/f1sWieV2vkV3qkK33qY4vg6jVNQcsyAa.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>3950</ListPrice>
-        <CondominiumFee>836.9</CondominiumFee>
-        <LivingArea unit="square metres">47</LivingArea>
-        <Bedrooms>1</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Suites>0</Suites>
-        <Garage>1</Garage>
-        <Description><![CDATA[Ótimo apartamento para locação no Unic Cambuí. Apartamento semimobiliado, Possui 1 quarto com armário, bancada escritório, ar-condicionado. Sala 2 ambientes com rack e cortina. Sacada com pia com ponto grill e gabinete. Cozinha planejada com cooktop e geladeira. Área de serviço. Banheiro com gabinete, boxe e espelho. Pronto para morar! 1 vaga de garagem no subsolo. Condomínio com portaria, piscina, fitness, espaço gourmet e churrasqueira com forno de pizza. Localização privilegiada com toda infraestrutura de comércio e serviços ao redor, ao lado da Pizzaria Bráz. Entre em contato e agende uma visita!]]></Description>
-                <Features>
-          <Feature>Ar Condicionado</Feature>
-          <Feature>Churrasqueira</Feature>
-          <Feature>Piscina</Feature>
-          <Feature>Armários Planejados</Feature>
-          <Feature>Área de Serviço</Feature>
-          <Feature>Varanda / Terraço</Feature>
-          <Feature>Academia / Fitness</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Cambuí</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>24</ListingID>
-      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0616</DetailViewUrl>
             <Media>
@@ -1521,7 +1470,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>25</ListingID>
+      <ListingID>24</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0523</DetailViewUrl>
@@ -1600,7 +1549,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>26</ListingID>
+      <ListingID>25</ListingID>
       <Title><![CDATA[Loja/Salão no Swiss Park - Alto Padrão no Swiss Park]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=LO0001</DetailViewUrl>
@@ -1634,6 +1583,51 @@
         <State>São Paulo</State>
         <City>Campinas</City>
         <Neighborhood>Swiss Park</Neighborhood>
+      </Location>
+    </Listing>
+    <Listing>
+      <ListingID>26</ListingID>
+      <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0078</DetailViewUrl>
+            <Media>
+        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg</Item>
+        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg</Item>
+        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg</Item>
+        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg</Item>
+        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg</Item>
+        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg</Item>
+        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg</Item>
+        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg</Item>
+        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg</Item>
+        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg</Item>
+        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg</Item>
+        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg</Item>
+        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg</Item>
+        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg</Item>
+        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg</Item>
+        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Commercial</UsageType>
+        <PropertyType>Apartment</PropertyType>
+        <ListPrice>280000</ListPrice>
+        <CondominiumFee>700</CondominiumFee>
+        <LivingArea unit="square metres">36</LivingArea>
+        <Bedrooms>0</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Suites>0</Suites>
+        <Garage>1</Garage>
+        <Description><![CDATA[Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!]]></Description>
+                <Features>
+          <Feature>Varanda / Terraço</Feature>
+        </Features>
+      </Details>
+      <Location>
+        <Country>Brasil</Country>
+        <State>São Paulo</State>
+        <City>Campinas</City>
+        <Neighborhood>Centro</Neighborhood>
       </Location>
     </Listing>
     <Listing>
@@ -1823,7 +1817,7 @@
         <Bathrooms>2</Bathrooms>
         <Suites>1</Suites>
         <Garage>1</Garage>
-        <Description><![CDATA[Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte público, comércio e serviços. Agende sua visita!]]></Description>
+        <Description><![CDATA[Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte p��blico, comércio e serviços. Agende sua visita!]]></Description>
                 <Features>
           <Feature>Churrasqueira</Feature>
           <Feature>Piscina</Feature>
@@ -1887,51 +1881,6 @@
     </Listing>
     <Listing>
       <ListingID>31</ListingID>
-      <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0078</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Commercial</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>280000</ListPrice>
-        <CondominiumFee>700</CondominiumFee>
-        <LivingArea unit="square metres">36</LivingArea>
-        <Bedrooms>0</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Suites>0</Suites>
-        <Garage>1</Garage>
-        <Description><![CDATA[Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!]]></Description>
-                <Features>
-          <Feature>Varanda / Terraço</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Centro</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>32</ListingID>
       <Title><![CDATA[Apartamento no Vila Nova - Alto Padrão no Vila Nova]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0637</DetailViewUrl>
@@ -1987,7 +1936,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>33</ListingID>
+      <ListingID>32</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=PH0001</DetailViewUrl>
@@ -2077,7 +2026,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>34</ListingID>
+      <ListingID>33</ListingID>
       <Title><![CDATA[Apartamento no Fazenda São Quirino - Alto Padrão no Fazenda São Quirino]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0028</DetailViewUrl>
@@ -2163,7 +2112,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>35</ListingID>
+      <ListingID>34</ListingID>
       <Title><![CDATA[Apartamento no Taquaral - Alto Padrão no Taquaral]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0663</DetailViewUrl>
@@ -2244,7 +2193,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>36</ListingID>
+      <ListingID>35</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0087</DetailViewUrl>
@@ -2287,7 +2236,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>37</ListingID>
+      <ListingID>36</ListingID>
       <Title><![CDATA[Apartamento no Ponte Preta - Alto Padrão no Ponte Preta]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0694</DetailViewUrl>
@@ -2351,7 +2300,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>38</ListingID>
+      <ListingID>37</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0704</DetailViewUrl>
@@ -2433,7 +2382,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>39</ListingID>
+      <ListingID>38</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0724</DetailViewUrl>
@@ -2503,7 +2452,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>40</ListingID>
+      <ListingID>39</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0756</DetailViewUrl>
@@ -2571,7 +2520,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>41</ListingID>
+      <ListingID>40</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0095</DetailViewUrl>
@@ -2616,7 +2565,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>42</ListingID>
+      <ListingID>41</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0102</DetailViewUrl>
@@ -2661,7 +2610,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>43</ListingID>
+      <ListingID>42</ListingID>
       <Title><![CDATA[Apartamento no Bosque - Alto Padrão no Bosque]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0780</DetailViewUrl>
@@ -2720,7 +2669,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>44</ListingID>
+      <ListingID>43</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0104</DetailViewUrl>
@@ -2768,7 +2717,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>45</ListingID>
+      <ListingID>44</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0786</DetailViewUrl>
@@ -2806,7 +2755,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>46</ListingID>
+      <ListingID>45</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0785</DetailViewUrl>
@@ -2850,7 +2799,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>47</ListingID>
+      <ListingID>46</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0784</DetailViewUrl>
@@ -2888,7 +2837,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>48</ListingID>
+      <ListingID>47</ListingID>
       <Title><![CDATA[Chácara no Parque Valinhos - Alto Padrão no Parque Valinhos]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CH0007</DetailViewUrl>
@@ -2994,7 +2943,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>49</ListingID>
+      <ListingID>48</ListingID>
       <Title><![CDATA[Casa de Condomínio no Swiss Park - Alto Padrão no Swiss Park]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0069</DetailViewUrl>
@@ -3103,7 +3052,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>50</ListingID>
+      <ListingID>49</ListingID>
       <Title><![CDATA[Apartamento no Jardim Proença - Alto Padrão no Jardim Proença]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0024</DetailViewUrl>
@@ -3176,7 +3125,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>51</ListingID>
+      <ListingID>50</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0886</DetailViewUrl>
@@ -3245,7 +3194,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>52</ListingID>
+      <ListingID>51</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0119</DetailViewUrl>
@@ -3286,7 +3235,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>53</ListingID>
+      <ListingID>52</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0120</DetailViewUrl>
@@ -3328,7 +3277,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>54</ListingID>
+      <ListingID>53</ListingID>
       <Title><![CDATA[Apartamento no Sao Bernado - Alto Padrão no Sao Bernado]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0914</DetailViewUrl>
@@ -3376,7 +3325,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>55</ListingID>
+      <ListingID>54</ListingID>
       <Title><![CDATA[Flat no Alphaville - Alto Padrão no Alphaville]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=FL0002</DetailViewUrl>
@@ -3422,7 +3371,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>56</ListingID>
+      <ListingID>55</ListingID>
       <Title><![CDATA[Apartamento no Parque da Hípica - Alto Padrão no Parque da Hípica]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0027</DetailViewUrl>
@@ -3476,7 +3425,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>57</ListingID>
+      <ListingID>56</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0923</DetailViewUrl>
@@ -3543,7 +3492,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>58</ListingID>
+      <ListingID>57</ListingID>
       <Title><![CDATA[Apartamento no Vila Progresso - Alto Padrão no Vila Progresso]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0924</DetailViewUrl>
@@ -3587,7 +3536,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>59</ListingID>
+      <ListingID>58</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0122</DetailViewUrl>
@@ -3635,7 +3584,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>60</ListingID>
+      <ListingID>59</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CJ0001</DetailViewUrl>
@@ -3695,7 +3644,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>61</ListingID>
+      <ListingID>60</ListingID>
       <Title><![CDATA[Casa Padrão no Vila Jequitibás - Alto Padrão no Vila Jequitibás]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0084</DetailViewUrl>
@@ -3752,7 +3701,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>62</ListingID>
+      <ListingID>61</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0955</DetailViewUrl>
@@ -3824,7 +3773,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>63</ListingID>
+      <ListingID>62</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0130</DetailViewUrl>
@@ -3866,7 +3815,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>64</ListingID>
+      <ListingID>63</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0135</DetailViewUrl>
@@ -3908,7 +3857,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>65</ListingID>
+      <ListingID>64</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0134</DetailViewUrl>
@@ -3943,7 +3892,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>66</ListingID>
+      <ListingID>65</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0131</DetailViewUrl>
@@ -3978,7 +3927,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>67</ListingID>
+      <ListingID>66</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0133</DetailViewUrl>
@@ -4012,7 +3961,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>68</ListingID>
+      <ListingID>67</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0132</DetailViewUrl>
@@ -4047,7 +3996,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>69</ListingID>
+      <ListingID>68</ListingID>
       <Title><![CDATA[Loteamento/Condomínio no Fazenda Santa Cândida - Alto Padrão no Fazenda Santa Cândida]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=TE0027</DetailViewUrl>
@@ -4082,74 +4031,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>70</ListingID>
-      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
-      <TransactionType>For Rent</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0970</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://imgs.kenlo.io/shorten/1d5575b56362958d09b7ed84.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://imgs.kenlo.io/shorten/9a1368b36133326869c9c1cc.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://imgs.kenlo.io/shorten/11141eda3f10300f64df7611.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://imgs.kenlo.io/shorten/23b5fe3d390844f1fd31c238.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://imgs.kenlo.io/shorten/fa0dadce1bf96340137bee50.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://imgs.kenlo.io/shorten/3a9db4f4b621bb4792cca919.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://imgs.kenlo.io/shorten/e9771644eafece7eb9e31d6c.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://imgs.kenlo.io/shorten/96ef93e82465be503e0bf41b.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://imgs.kenlo.io/shorten/7c4cad4e46bc3be9a9311e19.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://imgs.kenlo.io/shorten/070dbe7f208ed5a648467ddb.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://imgs.kenlo.io/shorten/c4dd14f3c456f84791bca0e6.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://imgs.kenlo.io/shorten/e4b3d8b2d81a8046d741e930.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://imgs.kenlo.io/shorten/8c9a9c484fc2dc2405ccb938.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/8c310392568ba8ea02220486b2bf9eb9.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/b0810bd02770a259fda9e57ac058fa5a.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/d21363806c1c0f8ad4e53421649d4cc8.jpg</Item>
-        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/0f8c5815a1a519ccd480eb0196d4b9a1.jpg</Item>
-        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/6e13538a2a9818343a7030c1bb94106b.jpg</Item>
-        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/f6bd470ec701225fe21d076c6e34a8cc.jpg</Item>
-        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/8649d2fbcf28c9fd8ae9740d3cbb7b6e.jpg</Item>
-        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/1921b359a1814caa1365c41410030ded.jpg</Item>
-        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/80bdba711b0847e19f7d400d7d0172bc.jpg</Item>
-        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/fc69010b444dee67eac672c59d322ba4.jpg</Item>
-        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/2c0ac6188cb2defedae707279a52223c.jpg</Item>
-        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/ac1c6f33145707298c8923cb9048ed80.jpg</Item>
-        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/7ec8e1ba1aedfa6565dcf5f7b541694f.jpg</Item>
-        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/3e77cee56f0af2083fdd5b58d1333985.jpg</Item>
-        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/01c7ab1acb6685251c9b9266f32c6f92.jpg</Item>
-        <Item medium="image" caption="Foto 29">https://images.ingaiasites.com.br/77c3c8677ab682dc8f631ce6150ce673.jpg</Item>
-        <Item medium="image" caption="Foto 30">https://images.ingaiasites.com.br/4ba2511d42fa532e15d40119c831eeaa.jpg</Item>
-        <Item medium="image" caption="Foto 31">https://images.ingaiasites.com.br/6a49bf34a47c3301c7342bcafcc377f6.jpg</Item>
-        <Item medium="image" caption="Foto 32">https://images.ingaiasites.com.br/bdbf26a505c7bcd1e203a7ba58922134.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>2700</ListPrice>
-        <CondominiumFee>720</CondominiumFee>
-        <LivingArea unit="square metres">46</LivingArea>
-        <Bedrooms>1</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Suites>0</Suites>
-        <Garage>1</Garage>
-        <Description><![CDATA[Apartamento com 2 dormitórios para alugar, 46 m² por R$ 3.561/mês - Cambuí - Campinas/SP. Apartamento no Setin Home & Life, com 1 suíte, sala, cozinha com armários, área de serviço e varanda. 1 Vaga de garagem coberta. O Setin Home & Life Cambuí é um empreendimento diferenciado, com as áreas comuns finamente decoradas. Entregue em 2015. Piscinas adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, e mini mercado. Portaria 24h e manobrista 24h. Excelente localização, entre Cambuí, Centro e Guanabara. Fácil acesso ao transporte público, comércio e serviços. Agenda sua visita!!]]></Description>
-                <Features>
-          <Feature>Ar Condicionado</Feature>
-          <Feature>Piscina</Feature>
-          <Feature>Sauna</Feature>
-          <Feature>Armários Planejados</Feature>
-          <Feature>Área de Serviço</Feature>
-          <Feature>Varanda / Terraço</Feature>
-          <Feature>Academia / Fitness</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Cambuí</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>71</ListingID>
+      <ListingID>69</ListingID>
       <Title><![CDATA[Apartamento no Vila Brandina - Alto Padrão no Vila Brandina]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0029</DetailViewUrl>
@@ -4258,7 +4140,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>72</ListingID>
+      <ListingID>70</ListingID>
       <Title><![CDATA[Casa de Condomínio no Chácara das Nações - Alto Padrão no Chácara das Nações]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SO0073</DetailViewUrl>
@@ -4352,7 +4234,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>73</ListingID>
+      <ListingID>71</ListingID>
       <Title><![CDATA[Casa Padrão no São Bernardo - Alto Padrão no São Bernardo]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0098</DetailViewUrl>
@@ -4407,7 +4289,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>74</ListingID>
+      <ListingID>72</ListingID>
       <Title><![CDATA[Apartamento no Taquaral - Alto Padrão no Taquaral]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1017</DetailViewUrl>
@@ -4470,7 +4352,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>75</ListingID>
+      <ListingID>73</ListingID>
       <Title><![CDATA[Casa de Condomínio no Jardim Pari - Alto Padrão no Jardim Pari]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0101</DetailViewUrl>
@@ -4543,7 +4425,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>76</ListingID>
+      <ListingID>74</ListingID>
       <Title><![CDATA[Loja/Salão no Swiss Park - Alto Padrão no Swiss Park]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SL0003</DetailViewUrl>
@@ -4589,7 +4471,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>77</ListingID>
+      <ListingID>75</ListingID>
       <Title><![CDATA[Casa de Condomínio no Condomínio Terras do Cancioneiro - Alto Padrão no Condomínio Terras do Cancioneiro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0102</DetailViewUrl>
@@ -4653,7 +4535,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>78</ListingID>
+      <ListingID>76</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AD0008</DetailViewUrl>
@@ -4793,7 +4675,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>79</ListingID>
+      <ListingID>77</ListingID>
       <Title><![CDATA[Casa de Condomínio no Parque Brasil 500 - Alto Padrão no Parque Brasil 500]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0103</DetailViewUrl>
@@ -4873,7 +4755,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>80</ListingID>
+      <ListingID>78</ListingID>
       <Title><![CDATA[Casa de Condomínio no Parque Brasil 500 - Alto Padrão no Parque Brasil 500]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0104</DetailViewUrl>
@@ -4921,7 +4803,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>81</ListingID>
+      <ListingID>79</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0144</DetailViewUrl>
@@ -4968,7 +4850,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>82</ListingID>
+      <ListingID>80</ListingID>
       <Title><![CDATA[Apartamento no Residencial Parque da Fazenda - Alto Padrão no Residencial Parque da Fazenda]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1032</DetailViewUrl>
@@ -5024,7 +4906,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>83</ListingID>
+      <ListingID>81</ListingID>
       <Title><![CDATA[Casa de Condomínio no Royal Garden - Alto Padrão no Royal Garden]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0107</DetailViewUrl>
@@ -5071,7 +4953,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>84</ListingID>
+      <ListingID>82</ListingID>
       <Title><![CDATA[Casa de Condomínio no Parque Brasil 500 - Alto Padrão no Parque Brasil 500]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0111</DetailViewUrl>
@@ -5140,7 +5022,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>85</ListingID>
+      <ListingID>83</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0145</DetailViewUrl>
@@ -5187,7 +5069,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>86</ListingID>
+      <ListingID>84</ListingID>
       <Title><![CDATA[Apartamento no Vila Progresso - Alto Padrão no Vila Progresso]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1059</DetailViewUrl>
@@ -5264,7 +5146,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>87</ListingID>
+      <ListingID>85</ListingID>
       <Title><![CDATA[Apartamento no Vila Progresso - Alto Padrão no Vila Progresso]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1062</DetailViewUrl>
@@ -5330,7 +5212,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>88</ListingID>
+      <ListingID>86</ListingID>
       <Title><![CDATA[Casa de Condomínio no Alphaville - Alto Padrão no Alphaville]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0115</DetailViewUrl>
@@ -5416,7 +5298,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>89</ListingID>
+      <ListingID>87</ListingID>
       <Title><![CDATA[Loteamento/Condomínio no Arborais - Alto Padrão no Arborais]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=TE0031</DetailViewUrl>
@@ -5451,7 +5333,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>90</ListingID>
+      <ListingID>88</ListingID>
       <Title><![CDATA[Apartamento no Parque Industrial - Alto Padrão no Parque Industrial]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1092</DetailViewUrl>
@@ -5544,7 +5426,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>91</ListingID>
+      <ListingID>89</ListingID>
       <Title><![CDATA[Apartamento no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1095</DetailViewUrl>
@@ -5591,7 +5473,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>92</ListingID>
+      <ListingID>90</ListingID>
       <Title><![CDATA[Apartamento no Jardim Ipiranga - Alto Padrão no Jardim Ipiranga]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1116</DetailViewUrl>
@@ -5648,7 +5530,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>93</ListingID>
+      <ListingID>91</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1120</DetailViewUrl>
@@ -5720,7 +5602,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>94</ListingID>
+      <ListingID>92</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1126</DetailViewUrl>
@@ -5793,7 +5675,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>95</ListingID>
+      <ListingID>93</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1130</DetailViewUrl>
@@ -5853,7 +5735,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>96</ListingID>
+      <ListingID>94</ListingID>
       <Title><![CDATA[Casa de Condomínio no Alphaville - Alto Padrão no Alphaville]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SO0074</DetailViewUrl>
@@ -5947,7 +5829,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>97</ListingID>
+      <ListingID>95</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1143</DetailViewUrl>
@@ -5988,7 +5870,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>98</ListingID>
+      <ListingID>96</ListingID>
       <Title><![CDATA[Casa de Condomínio no Loteamento Parque dos Alecrins - Alto Padrão no Loteamento Parque dos Alecrins]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0122</DetailViewUrl>
@@ -6084,7 +5966,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>99</ListingID>
+      <ListingID>97</ListingID>
       <Title><![CDATA[Apartamento no Botafogo - Alto Padrão no Botafogo]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1156</DetailViewUrl>
@@ -6185,7 +6067,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>100</ListingID>
+      <ListingID>98</ListingID>
       <Title><![CDATA[Casa de Condomínio no Swiss Park - Alto Padrão no Swiss Park]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0123</DetailViewUrl>
@@ -6293,7 +6175,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>101</ListingID>
+      <ListingID>99</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1162</DetailViewUrl>
@@ -6368,7 +6250,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>102</ListingID>
+      <ListingID>100</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1163</DetailViewUrl>
@@ -6439,7 +6321,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>103</ListingID>
+      <ListingID>101</ListingID>
       <Title><![CDATA[Casa Padrão no Vila Lemos - Alto Padrão no Vila Lemos]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0091</DetailViewUrl>
@@ -6490,7 +6372,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>104</ListingID>
+      <ListingID>102</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1167</DetailViewUrl>
@@ -6564,7 +6446,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>105</ListingID>
+      <ListingID>103</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1171</DetailViewUrl>
@@ -6638,7 +6520,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>106</ListingID>
+      <ListingID>104</ListingID>
       <Title><![CDATA[Apartamento no Swift - Alto Padrão no Swift]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1177</DetailViewUrl>
@@ -6683,7 +6565,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>107</ListingID>
+      <ListingID>105</ListingID>
       <Title><![CDATA[Apartamento no Vila Progresso - Alto Padrão no Vila Progresso]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1187</DetailViewUrl>
@@ -6730,7 +6612,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>108</ListingID>
+      <ListingID>106</ListingID>
       <Title><![CDATA[Casa Padrão no Parque das Universidades - Alto Padrão no Parque das Universidades]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0113</DetailViewUrl>
@@ -6806,7 +6688,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>109</ListingID>
+      <ListingID>107</ListingID>
       <Title><![CDATA[Apartamento no Jardim Guanabara - Alto Padrão no Jardim Guanabara]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1192</DetailViewUrl>
@@ -6856,7 +6738,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>110</ListingID>
+      <ListingID>108</ListingID>
       <Title><![CDATA[Apartamento no Nova Campinas - Alto Padrão no Nova Campinas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1199</DetailViewUrl>
@@ -6915,7 +6797,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>111</ListingID>
+      <ListingID>109</ListingID>
       <Title><![CDATA[Apartamento no Nova Campinas - Alto Padrão no Nova Campinas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1200</DetailViewUrl>
@@ -6979,7 +6861,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>112</ListingID>
+      <ListingID>110</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Jardim Guanabara - Alto Padrão no Jardim Guanabara]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=LJ0001</DetailViewUrl>
@@ -7033,7 +6915,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>113</ListingID>
+      <ListingID>111</ListingID>
       <Title><![CDATA[Casa Comercial no Nova Campinas - Alto Padrão no Nova Campinas]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0129</DetailViewUrl>
@@ -7082,7 +6964,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>114</ListingID>
+      <ListingID>112</ListingID>
       <Title><![CDATA[Casa de Condomínio no Swiss Park - Alto Padrão no Swiss Park]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0132</DetailViewUrl>
@@ -7148,7 +7030,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>115</ListingID>
+      <ListingID>113</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1209</DetailViewUrl>
@@ -7227,7 +7109,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>116</ListingID>
+      <ListingID>114</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1213</DetailViewUrl>
@@ -7272,7 +7154,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>117</ListingID>
+      <ListingID>115</ListingID>
       <Title><![CDATA[Apartamento no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1215</DetailViewUrl>
@@ -7310,7 +7192,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>118</ListingID>
+      <ListingID>116</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0155</DetailViewUrl>
@@ -7355,7 +7237,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>119</ListingID>
+      <ListingID>117</ListingID>
       <Title><![CDATA[Loja/Salão no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SL0004</DetailViewUrl>
@@ -7388,6 +7270,106 @@
         <State>São Paulo</State>
         <City>Campinas</City>
         <Neighborhood>Centro</Neighborhood>
+      </Location>
+    </Listing>
+    <Listing>
+      <ListingID>118</ListingID>
+      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1220</DetailViewUrl>
+            <Media>
+        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/0625cd741357d9a38e86653970aab111.jpg</Item>
+        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/24a142a73fd028bc5a37892f0a7fe2e7.jpg</Item>
+        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/f08744e5d59f8087e43f92f8fc53a7bb.jpg</Item>
+        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/f60c8ef54761171dc59a110e21ce1a34.jpg</Item>
+        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/9df98cd99d3dae79e35cd4e6ec86f778.jpg</Item>
+        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/a7ce6ce8271f74dc6f07f563c5aa8b30.jpg</Item>
+        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/1c457636a3bf1b7ad030b6b5b8797d0f.jpg</Item>
+        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/a614b690417763836282971418b1a1a9.jpg</Item>
+        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/f72387a6e285144f00841a91af133dc7.jpg</Item>
+        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/5ed49a6087abb1cb12ab9073e13ad916.jpg</Item>
+        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/bcf16f5812988f67284924ba344d4bf5.jpg</Item>
+        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/94924334a0de40f8643e2d36daadda46.jpg</Item>
+        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/6001bd13f8ef1ae7d65cb1526ab92343.jpg</Item>
+        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/2b17f64511e021adf9b228aab2d085d5.jpg</Item>
+        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/ecbef44bd03c88fa329615302367665c.jpg</Item>
+        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/bf639d0c33d1cdd07c2fc877bf1cb7ae.jpg</Item>
+        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/d5e7d2488baf9fa7450ccdbbd08ea00a.jpg</Item>
+        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/cf6683775cae772108c8dd0821459900.jpg</Item>
+        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/01fe7af448f73c8801e630bcf4eff40f.jpg</Item>
+        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/2aa56ee919821e3ada59a9a3158eb306.jpg</Item>
+        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/2b6fa9071b24ef341d61b2dc075d0ffe.jpg</Item>
+        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/420642b1779b14c97b0671eb4ea4bb25.jpg</Item>
+        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/1f7f6035ac2decaa5e37629b02b13312.jpg</Item>
+        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/54ee466c636cbdb35730642c727b42e8.jpg</Item>
+        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/a2c08c45fb0751f96273f0693d62959a.jpg</Item>
+        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/3e41c9df44101fed79f80b3617c8902f.jpg</Item>
+        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/13bb3e6be43fe111e7eb67b341687529.jpg</Item>
+        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/1f91608821f888bd4a15b33f3b8d8702.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Apartment</PropertyType>
+        <ListPrice>1050000</ListPrice>
+        <CondominiumFee>1286.85</CondominiumFee>
+        <LivingArea unit="square metres">130</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>2</Bathrooms>
+        <Suites>1</Suites>
+        <Garage>2</Garage>
+        <Description><![CDATA[Apartamento com 3 dormitórios à venda, 130 m² por R$ 1.050.000 - Cambuí - Campinas/SP. Amplo e arejado apartamento com 3 dormitórios com armários, sendo 1 suíte com closet, todos com sacada. Sala 2 ambientes para maior conforto. Cozinha planejada com design funcional. Área de serviço e despensa. Garagem com 2 vagas cobertas. Prédio conta com piscina e salão de festas, ideal para entretenimento e lazer. Localização privilegiada. Agenda já sua visita!!]]></Description>
+                <Features>
+          <Feature>Armários Planejados</Feature>
+          <Feature>Área de Serviço</Feature>
+          <Feature>Varanda / Terraço</Feature>
+          <Feature>Closet</Feature>
+        </Features>
+      </Details>
+      <Location>
+        <Country>Brasil</Country>
+        <State>São Paulo</State>
+        <City>Campinas</City>
+        <Neighborhood>Cambuí</Neighborhood>
+      </Location>
+    </Listing>
+    <Listing>
+      <ListingID>119</ListingID>
+      <Title><![CDATA[Loteamento/Condomínio no Parque Brasil 500 - Alto Padrão no Parque Brasil 500]]></Title>
+      <TransactionType>For Sale</TransactionType>
+      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=TE0033</DetailViewUrl>
+            <Media>
+        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/94c1730c0bf54205ca36567aea81add8.jpg</Item>
+        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/e98e1161317a1ed3d68f3b0fd6feb40b.jpg</Item>
+        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/3e1fcf7362668af8b5d6faea05e8c06f.jpg</Item>
+        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/50045d9ec2b9b46650ff4df354860535.jpg</Item>
+        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/d523a8a9cac19585d52d189c6f6e72c9.jpg</Item>
+        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/759e1dc5b1806dbd34d680946c11bef4.jpg</Item>
+        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/411bfa583db35adb21e7131b0edc21e5.jpg</Item>
+        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/5d90a66b307147bb171ecbf09db3209d.jpg</Item>
+        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/2a5b89605dc7a8a75bc2100213a9fc61.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Apartment</PropertyType>
+        <ListPrice>260000</ListPrice>
+        <CondominiumFee>0</CondominiumFee>
+        <LivingArea unit="square metres">226</LivingArea>
+        <Bedrooms>0</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Suites>0</Suites>
+        <Garage>0</Garage>
+        <Description><![CDATA[Terreno no Loteamento Império do Café à venda, 226 m² por R$ 260.000 - Parque Brasil 500 - Paulínia/SP. O Império do Café é um loteamento planejado que une conforto, natureza e praticidade em uma das regiões mais valorizadas de Paulínia, cidade com o maior PIB per capita do interior paulista. Os lotes residenciais a partir de 200 m² oferecem o espaço ideal para construir o lar dos sonhos, em um ambiente tranquilo e com infraestrutura completa: rede elétrica, água, gás encanado, esgoto, drenagem pluvial, pavimentação asfáltica e portaria com segurança 24h. O empreendimento conta ainda com clube exclusivo, piscinas, academia, brinquedoteca, salão de festas, quadras esportivas, beach tennis, horta, pomar, redário e amplas áreas verdes que totalizam mais de 139 mil m². Com localização privilegiada, próximo às principais avenidas e à Rodovia Anhanguera, o Império do Café oferece toda a conveniência da cidade com o bem-estar e a qualidade de vida do campo o lugar perfeito para viver o sabor intenso da felicidade. Previsão de entrega para Julho de 2026, sujeito a alteração.]]></Description>
+                <Features>
+          <Feature>Armários Planejados</Feature>
+          <Feature>Academia / Fitness</Feature>
+          <Feature>Quadra Esportiva</Feature>
+        </Features>
+      </Details>
+      <Location>
+        <Country>Brasil</Country>
+        <State>São Paulo</State>
+        <City>Campinas</City>
+        <Neighborhood>Parque Brasil 500</Neighborhood>
       </Location>
     </Listing>
     <Listing>
@@ -7764,106 +7746,6 @@
     </Listing>
     <Listing>
       <ListingID>127</ListingID>
-      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1220</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/0625cd741357d9a38e86653970aab111.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/24a142a73fd028bc5a37892f0a7fe2e7.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/f08744e5d59f8087e43f92f8fc53a7bb.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/f60c8ef54761171dc59a110e21ce1a34.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/9df98cd99d3dae79e35cd4e6ec86f778.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/a7ce6ce8271f74dc6f07f563c5aa8b30.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/1c457636a3bf1b7ad030b6b5b8797d0f.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/a614b690417763836282971418b1a1a9.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/f72387a6e285144f00841a91af133dc7.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/5ed49a6087abb1cb12ab9073e13ad916.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/bcf16f5812988f67284924ba344d4bf5.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/94924334a0de40f8643e2d36daadda46.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/6001bd13f8ef1ae7d65cb1526ab92343.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/2b17f64511e021adf9b228aab2d085d5.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/ecbef44bd03c88fa329615302367665c.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/bf639d0c33d1cdd07c2fc877bf1cb7ae.jpg</Item>
-        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/d5e7d2488baf9fa7450ccdbbd08ea00a.jpg</Item>
-        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/cf6683775cae772108c8dd0821459900.jpg</Item>
-        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/01fe7af448f73c8801e630bcf4eff40f.jpg</Item>
-        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/2aa56ee919821e3ada59a9a3158eb306.jpg</Item>
-        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/2b6fa9071b24ef341d61b2dc075d0ffe.jpg</Item>
-        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/420642b1779b14c97b0671eb4ea4bb25.jpg</Item>
-        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/1f7f6035ac2decaa5e37629b02b13312.jpg</Item>
-        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/54ee466c636cbdb35730642c727b42e8.jpg</Item>
-        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/a2c08c45fb0751f96273f0693d62959a.jpg</Item>
-        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/3e41c9df44101fed79f80b3617c8902f.jpg</Item>
-        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/13bb3e6be43fe111e7eb67b341687529.jpg</Item>
-        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/1f91608821f888bd4a15b33f3b8d8702.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>1050000</ListPrice>
-        <CondominiumFee>1286.85</CondominiumFee>
-        <LivingArea unit="square metres">130</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>2</Bathrooms>
-        <Suites>1</Suites>
-        <Garage>2</Garage>
-        <Description><![CDATA[Apartamento com 3 dormitórios à venda, 130 m² por R$ 1.050.000 - Cambuí - Campinas/SP. Amplo e arejado apartamento com 3 dormitórios com armários, sendo 1 suíte com closet, todos com sacada. Sala 2 ambientes para maior conforto. Cozinha planejada com design funcional. Área de serviço e despensa. Garagem com 2 vagas cobertas. Prédio conta com piscina e salão de festas, ideal para entretenimento e lazer. Localização privilegiada. Agenda já sua visita!!]]></Description>
-                <Features>
-          <Feature>Armários Planejados</Feature>
-          <Feature>Área de Serviço</Feature>
-          <Feature>Varanda / Terraço</Feature>
-          <Feature>Closet</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Cambuí</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>128</ListingID>
-      <Title><![CDATA[Loteamento/Condomínio no Parque Brasil 500 - Alto Padrão no Parque Brasil 500]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=TE0033</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/94c1730c0bf54205ca36567aea81add8.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/e98e1161317a1ed3d68f3b0fd6feb40b.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/3e1fcf7362668af8b5d6faea05e8c06f.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/50045d9ec2b9b46650ff4df354860535.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/d523a8a9cac19585d52d189c6f6e72c9.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/759e1dc5b1806dbd34d680946c11bef4.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/411bfa583db35adb21e7131b0edc21e5.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/5d90a66b307147bb171ecbf09db3209d.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/2a5b89605dc7a8a75bc2100213a9fc61.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>260000</ListPrice>
-        <CondominiumFee>0</CondominiumFee>
-        <LivingArea unit="square metres">226</LivingArea>
-        <Bedrooms>0</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Suites>0</Suites>
-        <Garage>0</Garage>
-        <Description><![CDATA[Terreno no Loteamento Império do Café à venda, 226 m² por R$ 260.000 - Parque Brasil 500 - Paulínia/SP. O Império do Café é um loteamento planejado que une conforto, natureza e praticidade em uma das regiões mais valorizadas de Paulínia, cidade com o maior PIB per capita do interior paulista. Os lotes residenciais a partir de 200 m² oferecem o espaço ideal para construir o lar dos sonhos, em um ambiente tranquilo e com infraestrutura completa: rede elétrica, água, gás encanado, esgoto, drenagem pluvial, pavimentação asfáltica e portaria com segurança 24h. O empreendimento conta ainda com clube exclusivo, piscinas, academia, brinquedoteca, salão de festas, quadras esportivas, beach tennis, horta, pomar, redário e amplas áreas verdes que totalizam mais de 139 mil m². Com localização privilegiada, próximo às principais avenidas e à Rodovia Anhanguera, o Império do Café oferece toda a conveniência da cidade com o bem-estar e a qualidade de vida do campo o lugar perfeito para viver o sabor intenso da felicidade. Previsão de entrega para Julho de 2026, sujeito a alteração.]]></Description>
-                <Features>
-          <Feature>Armários Planejados</Feature>
-          <Feature>Academia / Fitness</Feature>
-          <Feature>Quadra Esportiva</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Parque Brasil 500</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>129</ListingID>
       <Title><![CDATA[Apartamento no Nova Campinas - Alto Padrão no Nova Campinas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1231</DetailViewUrl>
@@ -7905,7 +7787,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>130</ListingID>
+      <ListingID>128</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1232</DetailViewUrl>
@@ -7954,7 +7836,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>131</ListingID>
+      <ListingID>129</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0156</DetailViewUrl>
@@ -7996,7 +7878,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>132</ListingID>
+      <ListingID>130</ListingID>
       <Title><![CDATA[Apartamento no Mansões Santo Antônio - Alto Padrão no Mansões Santo Antônio]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1244</DetailViewUrl>
@@ -8041,7 +7923,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>133</ListingID>
+      <ListingID>131</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1246</DetailViewUrl>
@@ -8110,7 +7992,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>134</ListingID>
+      <ListingID>132</ListingID>
       <Title><![CDATA[Casa de Condomínio no Jardim Pari - Alto Padrão no Jardim Pari]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0138</DetailViewUrl>
@@ -8195,7 +8077,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>135</ListingID>
+      <ListingID>133</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1253</DetailViewUrl>
@@ -8237,7 +8119,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>136</ListingID>
+      <ListingID>134</ListingID>
       <Title><![CDATA[Kitchenette/Conjugados no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=KN0009</DetailViewUrl>
@@ -8278,7 +8160,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>137</ListingID>
+      <ListingID>135</ListingID>
       <Title><![CDATA[Loteamento/Condomínio no Residencial Jatibela - Alto Padrão no Residencial Jatibela]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=TE0034</DetailViewUrl>
@@ -8324,7 +8206,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>138</ListingID>
+      <ListingID>136</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1265</DetailViewUrl>
@@ -8381,7 +8263,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>139</ListingID>
+      <ListingID>137</ListingID>
       <Title><![CDATA[Apartamento no Jardim Flamboyant - Alto Padrão no Jardim Flamboyant]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1267</DetailViewUrl>
@@ -8429,7 +8311,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>140</ListingID>
+      <ListingID>138</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0157</DetailViewUrl>
@@ -8466,7 +8348,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>141</ListingID>
+      <ListingID>139</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0158</DetailViewUrl>
@@ -8513,7 +8395,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>142</ListingID>
+      <ListingID>140</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0159</DetailViewUrl>
@@ -8551,7 +8433,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>143</ListingID>
+      <ListingID>141</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0160</DetailViewUrl>
@@ -8603,7 +8485,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>144</ListingID>
+      <ListingID>142</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1270</DetailViewUrl>
@@ -8667,7 +8549,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>145</ListingID>
+      <ListingID>143</ListingID>
       <Title><![CDATA[Casa Comercial no Jardim Planalto de Viracopos - Alto Padrão no Jardim Planalto de Viracopos]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0139</DetailViewUrl>
@@ -8707,7 +8589,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>146</ListingID>
+      <ListingID>144</ListingID>
       <Title><![CDATA[Casa de Condomínio no Fazenda da Grama - Alto Padrão no Fazenda da Grama]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0140</DetailViewUrl>
@@ -8810,7 +8692,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>147</ListingID>
+      <ListingID>145</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1273</DetailViewUrl>
@@ -8874,7 +8756,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>148</ListingID>
+      <ListingID>146</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1275</DetailViewUrl>
@@ -8949,7 +8831,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>149</ListingID>
+      <ListingID>147</ListingID>
       <Title><![CDATA[Apartamento no Jardim Nova Europa - Alto Padrão no Jardim Nova Europa]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0031</DetailViewUrl>
@@ -9029,7 +8911,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>150</ListingID>
+      <ListingID>148</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1277</DetailViewUrl>
@@ -9099,7 +8981,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>151</ListingID>
+      <ListingID>149</ListingID>
       <Title><![CDATA[Casa de Condomínio no Sousas - Alto Padrão no Sousas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0143</DetailViewUrl>
@@ -9201,7 +9083,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>152</ListingID>
+      <ListingID>150</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0164</DetailViewUrl>
@@ -9239,7 +9121,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>153</ListingID>
+      <ListingID>151</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0165</DetailViewUrl>
@@ -9279,7 +9161,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>154</ListingID>
+      <ListingID>152</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0167</DetailViewUrl>
@@ -9330,7 +9212,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>155</ListingID>
+      <ListingID>153</ListingID>
       <Title><![CDATA[Apartamento no Mansões Santo Antônio - Alto Padrão no Mansões Santo Antônio]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1286</DetailViewUrl>
@@ -9376,7 +9258,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>156</ListingID>
+      <ListingID>154</ListingID>
       <Title><![CDATA[Apartamento no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1287</DetailViewUrl>
@@ -9418,7 +9300,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>157</ListingID>
+      <ListingID>155</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1288</DetailViewUrl>
@@ -9474,7 +9356,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>158</ListingID>
+      <ListingID>156</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1289</DetailViewUrl>
@@ -9530,7 +9412,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>159</ListingID>
+      <ListingID>157</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1290</DetailViewUrl>
@@ -9586,7 +9468,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>160</ListingID>
+      <ListingID>158</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1291</DetailViewUrl>
@@ -9640,7 +9522,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>161</ListingID>
+      <ListingID>159</ListingID>
       <Title><![CDATA[Apartamento no Vila Nova - Alto Padrão no Vila Nova]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1292</DetailViewUrl>
@@ -9689,7 +9571,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>162</ListingID>
+      <ListingID>160</ListingID>
       <Title><![CDATA[Casa de Condomínio no Sousas - Alto Padrão no Sousas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0144</DetailViewUrl>
@@ -9804,7 +9686,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>163</ListingID>
+      <ListingID>161</ListingID>
       <Title><![CDATA[Casa de Condomínio no Sousas - Alto Padrão no Sousas]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0145</DetailViewUrl>
@@ -9923,7 +9805,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>164</ListingID>
+      <ListingID>162</ListingID>
       <Title><![CDATA[Casa de Condomínio no Loteamento Residencial Entre Verdes (Sousas) - Alto Padrão no Loteamento Residencial Entre Verdes (Sousas)]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0146</DetailViewUrl>
@@ -10018,7 +9900,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>165</ListingID>
+      <ListingID>163</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1294</DetailViewUrl>
@@ -10090,7 +9972,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>166</ListingID>
+      <ListingID>164</ListingID>
       <Title><![CDATA[Casa Comercial no Bosque - Alto Padrão no Bosque]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CA0147</DetailViewUrl>
@@ -10132,7 +10014,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>167</ListingID>
+      <ListingID>165</ListingID>
       <Title><![CDATA[Apartamento no Vila João Jorge - Alto Padrão no Vila João Jorge]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1300</DetailViewUrl>
@@ -10173,7 +10055,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>168</ListingID>
+      <ListingID>166</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1301</DetailViewUrl>
@@ -10241,7 +10123,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>169</ListingID>
+      <ListingID>167</ListingID>
       <Title><![CDATA[Apartamento no Botafogo - Alto Padrão no Botafogo]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1299</DetailViewUrl>
@@ -10330,7 +10212,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>170</ListingID>
+      <ListingID>168</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Vila Lídia - Alto Padrão no Vila Lídia]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0170</DetailViewUrl>
@@ -10376,7 +10258,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>171</ListingID>
+      <ListingID>169</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1305</DetailViewUrl>
@@ -10444,7 +10326,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>172</ListingID>
+      <ListingID>170</ListingID>
       <Title><![CDATA[Apartamento no Taquaral - Alto Padrão no Taquaral]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1306</DetailViewUrl>
@@ -10501,7 +10383,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>173</ListingID>
+      <ListingID>171</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0171</DetailViewUrl>
@@ -10542,7 +10424,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>174</ListingID>
+      <ListingID>172</ListingID>
       <Title><![CDATA[Apartamento no Mansões Santo Antônio - Alto Padrão no Mansões Santo Antônio]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1308</DetailViewUrl>
@@ -10585,7 +10467,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>175</ListingID>
+      <ListingID>173</ListingID>
       <Title><![CDATA[Apartamento no Mansões Santo Antônio - Alto Padrão no Mansões Santo Antônio]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1307</DetailViewUrl>
@@ -10626,7 +10508,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>176</ListingID>
+      <ListingID>174</ListingID>
       <Title><![CDATA[Apartamento no Jardim Brasil - Alto Padrão no Jardim Brasil]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1309</DetailViewUrl>
@@ -10701,7 +10583,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>177</ListingID>
+      <ListingID>175</ListingID>
       <Title><![CDATA[Apartamento no Mansões Santo Antônio - Alto Padrão no Mansões Santo Antônio]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1310</DetailViewUrl>
@@ -10740,7 +10622,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>178</ListingID>
+      <ListingID>176</ListingID>
       <Title><![CDATA[Apartamento no Bonfim - Alto Padrão no Bonfim]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1311</DetailViewUrl>
@@ -10791,7 +10673,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>179</ListingID>
+      <ListingID>177</ListingID>
       <Title><![CDATA[Apartamento no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP1312</DetailViewUrl>
