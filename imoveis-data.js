@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 15/12/2026 06:01:33
+   Data de Atualização: 16/12/2026 04:02:55
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -1641,7 +1641,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 1,
     "area": 65,
     "tag": "Oportunidade",
-    "desc": "Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte p��blico, comércio e serviços. Agende sua visita!",
+    "desc": "Apartamento com 2 dormitórios à venda, 65 m² por R$ 680.000 - Cambuí - Campinas/SP. Excelente oportunidade à venda apenas para investidor no Setin Home & Life Cambuí, um condomínio de alto padrão e diferenciado. Apartamento pronto para morar com 2 quartos (sendo 1 suíte) e 2 banheiros, todos com armários planejados, box, espelho e gabinete. A cozinha é rica em armários e integra-se à área de serviço completa, que conta com aquecedor a gás. A sacada gourmet com ponto grill e o living de 2 ambientes com painel e rack complementam o imóvel, que possui piso laminado e sol da manhã por ser em andar alto com vista privilegiada. O empreendimento oferece lazer completo: piscina adulto e infantil, academia equipada, spa com sauna, espaço gourmet, churrasqueira com forno de pizza, playground, salão de jogos com cinema, espaço office, mini mercado e solarium. Segurança total com portaria e manobrista 24 horas. Localização excelente e privilegiada, entre os bairros Cambuí, Centro e Guanabara, com fácil acesso ao transporte público, comércio e serviços. Agende sua visita!",
     "diferenciais": [
       "Churrasqueira",
       "Piscina",
@@ -7201,7 +7201,7 @@ const IMOVEIS_DATABASE = [
     "tipo": "apartamento",
     "finalidade": "aluguel",
     "preco": 900,
-    "condominio": 540,
+    "condominio": 672.61,
     "tipoOferta": "1",
     "quartos": 0,
     "suites": 0,
