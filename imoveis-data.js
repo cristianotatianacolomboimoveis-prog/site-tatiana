@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 16/12/2026 19:15:12
+   Data de Atualização: 17/12/2026 15:34:45
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -414,43 +414,66 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 9,
-    "codigo": "AP0397",
-    "nome": "Apartamento no Centro",
-    "bairro": "Centro",
+    "codigo": "AP0090",
+    "nome": "Apartamento no Cambuí",
+    "bairro": "Cambuí",
     "tipo": "apartamento",
     "finalidade": "compra",
-    "preco": 410000,
-    "condominio": 800,
+    "preco": 500000,
+    "condominio": 450,
     "tipoOferta": "1",
-    "quartos": 2,
-    "suites": 0,
+    "quartos": 1,
+    "suites": 1,
     "salas": 2,
     "banheiros": 1,
     "vagas": 1,
-    "area": 74,
+    "area": 46,
     "tag": "Oportunidade",
-    "desc": "Apartamento no Edifício Solar do Bosque, com 2 dormitórios à venda, 74 m² por R$ 410.000 - Cambuí. Sala 2 ambientes, cozinha com armários planejados em excelente estado; Área de serviço com WC e com armário; 2 quartos com armários planejados em excelente estado; Banheiro com gabinete, boxe e espelho. Entradas social e de serviço. Piso frio. Andar alto, 1 vaga coberta. Localização privilegiada no Cambuí, infraestrutura em comércio, serviços e transportes. Documentação em ordem para financiamento. Agende sua visita!",
+    "desc": "Oportunidade no Setin Home & Life Cambuí. Apartamento em andar alto, com sol da manhã. Piso laminado e projeto de iluminação. Mobília completa. Sala dois ambientes, com sofá retrátil, rack com painel e TV, tapete, cortina e armário; sacada gourmet com ponto grill, fechamento de vidro, móveis e puffs; cozinha rica em armários, com geladeira, cooktop, forno, micro-ondas e utensílios; área de serviço com máquina de lavar roupas; suíte com ar condicionado, cama e cortina; banheiro com gabinete, box, espelho e chuveiro com aquecimento à gás. Pronto para morar! Uma vaga coberta. Condomínio com portaria 24h, manobrista, piscinas adulto e infantil, playground, salão de jogos com cinema, espaço gourmet, churrasqueira, spa com sauna, academia. Excelente localização, fácil acesso ao transporte público, infraestrutura em comércio e serviços. Próximo ao Centro e Guanabara. Estará disponível para visitas a partir do dia 06/01/2027. Entre em contato para agendarmos sua visita!",
     "diferenciais": [
-      "Aceita Permuta",
+      "Ar Condicionado",
+      "Churrasqueira",
+      "Piscina",
+      "Sauna",
       "Área de Serviço",
-      "Armários Planejados"
+      "Armários Planejados",
+      "Varanda / Terraço",
+      "Academia / Fitness"
     ],
     "imagens": [
-      "https://images.ingaiasites.com.br/QSwn8bl8C5oEjqhYyFbSI0yyBTrlzdK7.jpg",
-      "https://images.ingaiasites.com.br/xyWJsCpSiC7RRQMonM2kDR62qE0OsZjd.jpg",
-      "https://images.ingaiasites.com.br/OgfwVMvT1KE7jvC2RF5zqTR6ATlGlE8n.jpg",
-      "https://images.ingaiasites.com.br/VJkmxwcqcvpUhsnGBsRI3W8QJYumhfg1.jpg",
-      "https://images.ingaiasites.com.br/oZNhtgcolACzERH1MGpHkaerM2qgLBTw.jpg",
-      "https://images.ingaiasites.com.br/qoEY3SoGbxzaXD1GesxNZHP7383DMR3b.jpg",
-      "https://images.ingaiasites.com.br/GcTbi7DFrqxN89d54esUU2iAUt094tKy.jpg",
-      "https://images.ingaiasites.com.br/2St94hXRG7lrJCLGUJhAVO4xTYoZjOUb.jpg",
-      "https://images.ingaiasites.com.br/Rbxw44hgkrju05vYNW9Y5kLpSpOerIyC.jpg",
-      "https://images.ingaiasites.com.br/yKdB7YmdgRQ1kDDTIlGTDvGNK04XyXfi.jpg",
-      "https://images.ingaiasites.com.br/jDfNAIVU8tYLtn6w8PeYTdlL1emChthI.jpg",
-      "https://images.ingaiasites.com.br/ZSCYL1ZXUrIzc26982su2wrAhQdPPqfG.jpg",
-      "https://images.ingaiasites.com.br/iQYYR1bleD8ksvAXnpkYElC2CP6CRliX.jpg",
-      "https://images.ingaiasites.com.br/tq3TVbZqXc88FgiDT2Ut7u65qKH0PFlR.jpg",
-      "https://images.ingaiasites.com.br/S15r6XSiSOU6YoNYNrdD0wxc8eMfNdUY.jpg"
+      "https://images.ingaiasites.com.br/IssGa453ahvKl3YI2105mAYBKAUetOUi.jpg",
+      "https://images.ingaiasites.com.br/gL6WWMDYyvASbUar9st4ZjXrY2F2P1yg.jpg",
+      "https://images.ingaiasites.com.br/hN52cjBJgBMrniepElWYCU5VCUeQQueD.jpg",
+      "https://images.ingaiasites.com.br/5zF8ed0OCUxFMMm9oFCBTznQ2PlOEs8F.jpg",
+      "https://images.ingaiasites.com.br/EDACnSoeiQVyDjmKduarOHJlDsK08gWa.jpg",
+      "https://images.ingaiasites.com.br/u7WleZiLslkXugBt1f7dbK1W0h36rvlb.jpg",
+      "https://images.ingaiasites.com.br/aks2gFi80B2RYfQrSOYtU726hc0LO7HZ.jpg",
+      "https://images.ingaiasites.com.br/7me8g0sQXlk5N9XKx9WChdteJgqD4nzv.jpg",
+      "https://images.ingaiasites.com.br/CyAg3tymMz7QJUpM1N1ua8iGKXAZiEnL.jpg",
+      "https://images.ingaiasites.com.br/ahi2itYWz6ydOy76G7kyQRitRl4UlABe.jpg",
+      "https://images.ingaiasites.com.br/Z5MGmMemqFzhER56wKXdJcfmCJSVZbtQ.jpg",
+      "https://images.ingaiasites.com.br/iaDc6ioFnarQYu7aX0N6IJFv1NrieeRB.jpg",
+      "https://images.ingaiasites.com.br/k2pP5Q0aUwVKH7BTUuCG3Wi4zW7WwcuW.jpg",
+      "https://images.ingaiasites.com.br/9kvJL7dXkoqqrcvkdioljje08y5jsZLq.jpg",
+      "https://images.ingaiasites.com.br/8c310392568ba8ea02220486b2bf9eb9.jpg",
+      "https://images.ingaiasites.com.br/b0810bd02770a259fda9e57ac058fa5a.jpg",
+      "https://images.ingaiasites.com.br/d21363806c1c0f8ad4e53421649d4cc8.jpg",
+      "https://images.ingaiasites.com.br/0f8c5815a1a519ccd480eb0196d4b9a1.jpg",
+      "https://images.ingaiasites.com.br/6e13538a2a9818343a7030c1bb94106b.jpg",
+      "https://images.ingaiasites.com.br/f6bd470ec701225fe21d076c6e34a8cc.jpg",
+      "https://images.ingaiasites.com.br/8649d2fbcf28c9fd8ae9740d3cbb7b6e.jpg",
+      "https://images.ingaiasites.com.br/1921b359a1814caa1365c41410030ded.jpg",
+      "https://images.ingaiasites.com.br/80bdba711b0847e19f7d400d7d0172bc.jpg",
+      "https://images.ingaiasites.com.br/fc69010b444dee67eac672c59d322ba4.jpg",
+      "https://images.ingaiasites.com.br/2c0ac6188cb2defedae707279a52223c.jpg",
+      "https://images.ingaiasites.com.br/ac1c6f33145707298c8923cb9048ed80.jpg",
+      "https://images.ingaiasites.com.br/7ec8e1ba1aedfa6565dcf5f7b541694f.jpg",
+      "https://images.ingaiasites.com.br/3e77cee56f0af2083fdd5b58d1333985.jpg",
+      "https://images.ingaiasites.com.br/01c7ab1acb6685251c9b9266f32c6f92.jpg",
+      "https://images.ingaiasites.com.br/77c3c8677ab682dc8f631ce6150ce673.jpg",
+      "https://images.ingaiasites.com.br/4ba2511d42fa532e15d40119c831eeaa.jpg",
+      "https://images.ingaiasites.com.br/6a49bf34a47c3301c7342bcafcc377f6.jpg",
+      "https://images.ingaiasites.com.br/bdbf26a505c7bcd1e203a7ba58922134.jpg"
     ]
   },
   {
@@ -746,6 +769,47 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 15,
+    "codigo": "AP0397",
+    "nome": "Apartamento no Centro",
+    "bairro": "Centro",
+    "tipo": "apartamento",
+    "finalidade": "compra",
+    "preco": 410000,
+    "condominio": 800,
+    "tipoOferta": "1",
+    "quartos": 2,
+    "suites": 0,
+    "salas": 2,
+    "banheiros": 1,
+    "vagas": 1,
+    "area": 74,
+    "tag": "Oportunidade",
+    "desc": "Apartamento no Edifício Solar do Bosque, com 2 dormitórios à venda, 74 m² por R$ 410.000 - Cambuí. Sala 2 ambientes, cozinha com armários planejados em excelente estado; Área de serviço com WC e com armário; 2 quartos com armários planejados em excelente estado; Banheiro com gabinete, boxe e espelho. Entradas social e de serviço. Piso frio. Andar alto, 1 vaga coberta. Localização privilegiada no Cambuí, infraestrutura em comércio, serviços e transportes. Documentação em ordem para financiamento. Agende sua visita!",
+    "diferenciais": [
+      "Aceita Permuta",
+      "Área de Serviço",
+      "Armários Planejados"
+    ],
+    "imagens": [
+      "https://images.ingaiasites.com.br/QSwn8bl8C5oEjqhYyFbSI0yyBTrlzdK7.jpg",
+      "https://images.ingaiasites.com.br/xyWJsCpSiC7RRQMonM2kDR62qE0OsZjd.jpg",
+      "https://images.ingaiasites.com.br/OgfwVMvT1KE7jvC2RF5zqTR6ATlGlE8n.jpg",
+      "https://images.ingaiasites.com.br/VJkmxwcqcvpUhsnGBsRI3W8QJYumhfg1.jpg",
+      "https://images.ingaiasites.com.br/oZNhtgcolACzERH1MGpHkaerM2qgLBTw.jpg",
+      "https://images.ingaiasites.com.br/qoEY3SoGbxzaXD1GesxNZHP7383DMR3b.jpg",
+      "https://images.ingaiasites.com.br/GcTbi7DFrqxN89d54esUU2iAUt094tKy.jpg",
+      "https://images.ingaiasites.com.br/2St94hXRG7lrJCLGUJhAVO4xTYoZjOUb.jpg",
+      "https://images.ingaiasites.com.br/Rbxw44hgkrju05vYNW9Y5kLpSpOerIyC.jpg",
+      "https://images.ingaiasites.com.br/yKdB7YmdgRQ1kDDTIlGTDvGNK04XyXfi.jpg",
+      "https://images.ingaiasites.com.br/jDfNAIVU8tYLtn6w8PeYTdlL1emChthI.jpg",
+      "https://images.ingaiasites.com.br/ZSCYL1ZXUrIzc26982su2wrAhQdPPqfG.jpg",
+      "https://images.ingaiasites.com.br/iQYYR1bleD8ksvAXnpkYElC2CP6CRliX.jpg",
+      "https://images.ingaiasites.com.br/tq3TVbZqXc88FgiDT2Ut7u65qKH0PFlR.jpg",
+      "https://images.ingaiasites.com.br/S15r6XSiSOU6YoNYNrdD0wxc8eMfNdUY.jpg"
+    ]
+  },
+  {
+    "id": 16,
     "codigo": "AP0428",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -794,7 +858,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 16,
+    "id": 17,
     "codigo": "SO0056",
     "nome": "Casa de Condomínio no Arboreto dos Jequitibás (Sousas)",
     "bairro": "Arboreto dos Jequitibás (Sousas)",
@@ -922,7 +986,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 17,
+    "id": 18,
     "codigo": "AP0519",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -993,7 +1057,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 18,
+    "id": 19,
     "codigo": "AP0522",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1056,7 +1120,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 19,
+    "id": 20,
     "codigo": "CA0045",
     "nome": "Casa de Condomínio no Terras do Cancioneiro",
     "bairro": "Terras do Cancioneiro",
@@ -1131,7 +1195,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 20,
+    "id": 21,
     "codigo": "AP0534",
     "nome": "Apartamento no Vila Aurocan",
     "bairro": "Vila Aurocan",
@@ -1181,7 +1245,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 21,
+    "id": 22,
     "codigo": "AP0539",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1239,7 +1303,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 22,
+    "id": 23,
     "codigo": "TE0017",
     "nome": "Loteamento/Condomínio no Observatório",
     "bairro": "Observatório",
@@ -1286,7 +1350,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 23,
+    "id": 24,
     "codigo": "AP0616",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1353,7 +1417,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 24,
+    "id": 25,
     "codigo": "AP0523",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1427,7 +1491,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 25,
+    "id": 26,
     "codigo": "LO0001",
     "nome": "Loja/Salão no Swiss Park",
     "bairro": "Swiss Park",
@@ -1456,46 +1520,6 @@ const IMOVEIS_DATABASE = [
       "https://images.ingaiasites.com.br/51a71fe6b95269c66213d4eab96cac9e.jpg",
       "https://images.ingaiasites.com.br/7028027f8c86b41fe016df1b553d5818.jpg",
       "https://images.ingaiasites.com.br/3c21b516a5239b1299cb994d623b8d79.jpg"
-    ]
-  },
-  {
-    "id": 26,
-    "codigo": "SA0078",
-    "nome": "Conjunto Comercial/sala no Centro",
-    "bairro": "Centro",
-    "tipo": "apartamento",
-    "finalidade": "compra",
-    "preco": 280000,
-    "condominio": 700,
-    "tipoOferta": "1",
-    "quartos": 0,
-    "suites": 0,
-    "salas": 0,
-    "banheiros": 1,
-    "vagas": 1,
-    "area": 36,
-    "tag": "Oportunidade",
-    "desc": "Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!",
-    "diferenciais": [
-      "Varanda / Terraço"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg",
-      "https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg",
-      "https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg",
-      "https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg",
-      "https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg",
-      "https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg",
-      "https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg",
-      "https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg",
-      "https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg",
-      "https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg",
-      "https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg",
-      "https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg",
-      "https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg",
-      "https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg",
-      "https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg",
-      "https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg"
     ]
   },
   {
@@ -1729,6 +1753,46 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 31,
+    "codigo": "SA0078",
+    "nome": "Conjunto Comercial/sala no Centro",
+    "bairro": "Centro",
+    "tipo": "apartamento",
+    "finalidade": "compra",
+    "preco": 280000,
+    "condominio": 700,
+    "tipoOferta": "1",
+    "quartos": 0,
+    "suites": 0,
+    "salas": 0,
+    "banheiros": 1,
+    "vagas": 1,
+    "area": 36,
+    "tag": "Oportunidade",
+    "desc": "Sala comercial à venda no Setin Midtown Office, 36 m² por R$ 280.000 - Centro - Campinas/SP. Últimas unidades direto com a incorporadora. Localização privilegiada na esquina da Avenida Aquidaban com a Rua José Paulino, vizinho ao bairro Cambuí, com fácil acesso às Rodovias D. Pedro I e Santos Dumont. Sala com sacada, 1 banheiro, 1 vaga de garagem com manobrista, recepção 24 horas e salas de reunião. Unidades de 33 a 38m² com possibilidade de junção. Os valores estão sujeitos a alteração sem aviso prévio! Agenda sua visita!",
+    "diferenciais": [
+      "Varanda / Terraço"
+    ],
+    "imagens": [
+      "https://images.ingaiasites.com.br/b355c76c1fb359eaeecb85c37e1cddb1.jpg",
+      "https://images.ingaiasites.com.br/fe4312caae0f782b032a039559fde29a.jpg",
+      "https://images.ingaiasites.com.br/00f6a01504c0d7e9e1d582c24948da47.jpg",
+      "https://images.ingaiasites.com.br/d7ee3d430596a90c693accd2f2f72fa9.jpg",
+      "https://images.ingaiasites.com.br/bf02697e7c4d74c968b2f2bf18452c41.jpg",
+      "https://images.ingaiasites.com.br/bd40d6805ecf2dc7cb6c51fa816a1d66.jpg",
+      "https://images.ingaiasites.com.br/29ced19cea03e4950a3654e26757343f.jpg",
+      "https://images.ingaiasites.com.br/106e826b72a6fa8fd5f8b15794b2017e.jpg",
+      "https://images.ingaiasites.com.br/cb5c7600e6cede97f6af42bc95b3a848.jpg",
+      "https://images.ingaiasites.com.br/d08bedc8e4eb739c02d003b83beb6f73.jpg",
+      "https://images.ingaiasites.com.br/6cd949babda112825c46369211af9764.jpg",
+      "https://images.ingaiasites.com.br/6f6c981595e731f8e3462d261e82e33e.jpg",
+      "https://images.ingaiasites.com.br/11f70f9dd5757f28123cd8817f5e53e2.jpg",
+      "https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg",
+      "https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg",
+      "https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg"
+    ]
+  },
+  {
+    "id": 32,
     "codigo": "AP0637",
     "nome": "Apartamento no Vila Nova",
     "bairro": "Vila Nova",
@@ -1779,7 +1843,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 32,
+    "id": 33,
     "codigo": "PH0001",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -1864,7 +1928,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 33,
+    "id": 34,
     "codigo": "CO0028",
     "nome": "Apartamento no Fazenda São Quirino",
     "bairro": "Fazenda São Quirino",
@@ -1945,7 +2009,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 34,
+    "id": 35,
     "codigo": "AP0663",
     "nome": "Apartamento no Taquaral",
     "bairro": "Taquaral",
@@ -2021,7 +2085,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 35,
+    "id": 36,
     "codigo": "SA0087",
     "nome": "Conjunto Comercial/sala no Centro",
     "bairro": "Centro",
@@ -2059,7 +2123,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 36,
+    "id": 37,
     "codigo": "AP0694",
     "nome": "Apartamento no Ponte Preta",
     "bairro": "Ponte Preta",
@@ -2118,7 +2182,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 37,
+    "id": 38,
     "codigo": "AP0704",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2195,7 +2259,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 38,
+    "id": 39,
     "codigo": "AP0724",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2260,7 +2324,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 39,
+    "id": 40,
     "codigo": "AP0756",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -2323,7 +2387,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 40,
+    "id": 41,
     "codigo": "SA0095",
     "nome": "Conjunto Comercial/sala no Cambuí",
     "bairro": "Cambuí",
@@ -2363,7 +2427,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 41,
+    "id": 42,
     "codigo": "SA0102",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -2400,60 +2464,6 @@ const IMOVEIS_DATABASE = [
       "https://images.ingaiasites.com.br/63d9b7c0f85c095321d751673eccc761.jpg",
       "https://images.ingaiasites.com.br/1aa8c4e66d85ebb3dbc0f32256cd364c.jpg",
       "https://images.ingaiasites.com.br/d62fec626d6b397852386f7a11e3708d.jpg"
-    ]
-  },
-  {
-    "id": 42,
-    "codigo": "AP0780",
-    "nome": "Apartamento no Bosque",
-    "bairro": "Bosque",
-    "tipo": "apartamento",
-    "finalidade": "compra",
-    "preco": 750000,
-    "condominio": 1588.63,
-    "tipoOferta": "1",
-    "quartos": 3,
-    "suites": 1,
-    "salas": 2,
-    "banheiros": 3,
-    "vagas": 2,
-    "area": 129,
-    "tag": "Oportunidade",
-    "desc": "Amplo apartamento em localização privilegiada no Bosque. Sala 2 ambientes; sacada com bela vista; lavabo; cozinha com armários planejados, fogão embutido e coifa; área de serviço; quarto e w.c. empregada; corredor com armário; 3 quartos, sendo 1 suíte, com armários; banheiro social e suíte com gabinete, box e espelho. Um dos quartos não possui armário. Ótimo acabamento, 2 vagas cobertas. Condomínio com salão de festas e portaria em horário comercial. Próximo ao Estádio do Guarani e Av Princesa DOeste. Infraestrutura em comércio, transportes e serviço",
-    "diferenciais": [
-      "Armários Planejados",
-      "Área de Serviço",
-      "Varanda / Terraço"
-    ],
-    "imagens": [
-      "https://images.ingaiasites.com.br/Z4TFs8ht77e8GC0i687EDAmFkaWWYYcg.jpg",
-      "https://images.ingaiasites.com.br/AJCN0EuhD3XvL6eBTz1Q2McRC7h79nmm.jpg",
-      "https://images.ingaiasites.com.br/kjhExVAdFyAOTBKVwGS5MJZYLRpC8ZBg.jpg",
-      "https://images.ingaiasites.com.br/QEJv40epr7WmIAizvtPBmeTgnQN0zoMF.jpg",
-      "https://images.ingaiasites.com.br/FBkO2OIEFxQuVpTcgHPap4UYQhcIml4h.jpg",
-      "https://images.ingaiasites.com.br/kWTjt0ISlEGAUCwF43yiECxqq9ZVwoHf.jpg",
-      "https://images.ingaiasites.com.br/BeYJ4i4CaoUukamFlZZeJGXaY6Ayt2ml.jpg",
-      "https://images.ingaiasites.com.br/BUxcVodK1UBhnC9PXfXNG3Oe8jDQyJGt.jpg",
-      "https://images.ingaiasites.com.br/b4GPEGPDrYljhy0IDReorGsfP2zcnL4T.jpg",
-      "https://images.ingaiasites.com.br/ikdi4PTrBwXrMhVIrndp3ibpWm4ootAX.jpg",
-      "https://images.ingaiasites.com.br/0dE1ewQEk4P4i5a9XB9WsuzuYR9t5LVM.jpg",
-      "https://images.ingaiasites.com.br/1IFMX2OXryNMTj1ezm65ueWW8SGnI4YF.jpg",
-      "https://images.ingaiasites.com.br/Gt7FtbjO11S8xXG80781G7CicKuKh8BF.jpg",
-      "https://images.ingaiasites.com.br/u3N0qYtDTMYRcRJctMqKqiiJs5TRN0E3.jpg",
-      "https://images.ingaiasites.com.br/6z2kUaKTMvZJNevy0nTApZqvGj4n8q5k.jpg",
-      "https://images.ingaiasites.com.br/iXFWCJyu82wIgP0p4fY2lnE37784sxPk.jpg",
-      "https://images.ingaiasites.com.br/fOPbiCe9Cx2aUN6sPOEzo1aTNOtLeJyP.jpg",
-      "https://images.ingaiasites.com.br/ff8zgjY50qWjvprSBxoTfcI9w36U45mG.jpg",
-      "https://images.ingaiasites.com.br/Jgc8gyCE0OaNB1kii4nqi4bUrugugGEA.jpg",
-      "https://images.ingaiasites.com.br/a38QpSDVIWyDhd5wJe6uqZaSbnNbeX9L.jpg",
-      "https://images.ingaiasites.com.br/07P19XHinbNBjZmzqm6b4IFtvpPGX7kD.jpg",
-      "https://images.ingaiasites.com.br/8I0I7odW2DVbq8SP4R6uFN9jLyTDsCn7.jpg",
-      "https://images.ingaiasites.com.br/ZgsfabG4HaySoVA67u4aweEbV9KB3HbQ.jpg",
-      "https://images.ingaiasites.com.br/e4LbhXh7LnX47uu6vFiataWe0g39Rmgo.jpg",
-      "https://images.ingaiasites.com.br/q5KrcNN9L4NrHEt4NU9snutTk4bKHOkF.jpg",
-      "https://images.ingaiasites.com.br/SsgV1CL1kN1cYCSqOFLdcpKeixK2rblC.jpg",
-      "https://images.ingaiasites.com.br/ImUZE6ib7vroIITGnsNLNxAS9FPayr7W.jpg",
-      "https://images.ingaiasites.com.br/MJWkSbIzfzEqkNfVdD2sgAgQ7I8cphRt.jpg"
     ]
   },
   {
@@ -9229,69 +9239,6 @@ const IMOVEIS_DATABASE = [
   },
   {
     "id": 166,
-    "codigo": "AP1301",
-    "nome": "Apartamento no Cambuí",
-    "bairro": "Cambuí",
-    "tipo": "apartamento",
-    "finalidade": "aluguel",
-    "preco": 3800,
-    "condominio": 900,
-    "tipoOferta": "1",
-    "quartos": 2,
-    "suites": 0,
-    "salas": 1,
-    "banheiros": 1,
-    "vagas": 1,
-    "area": 65,
-    "tag": "Oportunidade",
-    "desc": "Oportunidade no Setin Home & Life Cambuí. Apartamento com living 2 ambientes, sacada, cozinha americana planejada, área de serviço, 2 dormitórios, 1 suíte com armário planejado, 1 vaga coberta. Lazer completo com piscina adulto e infantil, academia completa, spa com sauna, espaço gourmet com churrasqueira e forno de pizza, salão de jogos com cinema, playground, mini mercado. Portaria 24h + manobrista. Localização Privilegiada no bairro do Cambuí, próximo ao Centro, comércio, restaurantes e transporte público, com fácil acesso a principais vias. Agende sua visita e viva o padrão Setin Home & Life!",
-    "diferenciais": [
-      "Churrasqueira",
-      "Piscina",
-      "Sauna",
-      "Armários Planejados",
-      "Área de Serviço",
-      "Varanda / Terraço",
-      "Academia / Fitness"
-    ],
-    "imagens": [
-      "https://imgs.kenlo.io/shorten/2685461d687d4eb4a194e742.jpg",
-      "https://imgs.kenlo.io/shorten/c99695d00049a488a24bc19a.jpg",
-      "https://imgs.kenlo.io/shorten/f07bb1cee5a698c957526600.jpg",
-      "https://imgs.kenlo.io/shorten/a34fdbe98c5275b7b2fb6d8a.jpg",
-      "https://imgs.kenlo.io/shorten/6ff90f8a585ea26304feabf9.jpg",
-      "https://imgs.kenlo.io/shorten/295a379d3384ac1ffba49a24.jpg",
-      "https://imgs.kenlo.io/shorten/961ccae24199c9ac1c746870.jpg",
-      "https://imgs.kenlo.io/shorten/7bb023a5c9f2c2a4d3125817.jpg",
-      "https://imgs.kenlo.io/shorten/bcb8234704276108e6c81127.jpg",
-      "https://imgs.kenlo.io/shorten/c979252b083a2552f5c8f506.jpg",
-      "https://imgs.kenlo.io/shorten/48ee255d25be7916b4c0d2be.jpg",
-      "https://imgs.kenlo.io/shorten/7e928aabbcd09b5168ec5cfe.jpg",
-      "https://imgs.kenlo.io/shorten/09ae5359c6fb1074d80ed086.jpg",
-      "https://imgs.kenlo.io/shorten/0d078ab427421673b65e0893.jpg",
-      "https://images.ingaiasites.com.br/8c310392568ba8ea02220486b2bf9eb9.jpg",
-      "https://images.ingaiasites.com.br/b0810bd02770a259fda9e57ac058fa5a.jpg",
-      "https://images.ingaiasites.com.br/d21363806c1c0f8ad4e53421649d4cc8.jpg",
-      "https://images.ingaiasites.com.br/0f8c5815a1a519ccd480eb0196d4b9a1.jpg",
-      "https://images.ingaiasites.com.br/6e13538a2a9818343a7030c1bb94106b.jpg",
-      "https://images.ingaiasites.com.br/f6bd470ec701225fe21d076c6e34a8cc.jpg",
-      "https://images.ingaiasites.com.br/8649d2fbcf28c9fd8ae9740d3cbb7b6e.jpg",
-      "https://images.ingaiasites.com.br/1921b359a1814caa1365c41410030ded.jpg",
-      "https://images.ingaiasites.com.br/80bdba711b0847e19f7d400d7d0172bc.jpg",
-      "https://images.ingaiasites.com.br/fc69010b444dee67eac672c59d322ba4.jpg",
-      "https://images.ingaiasites.com.br/2c0ac6188cb2defedae707279a52223c.jpg",
-      "https://images.ingaiasites.com.br/ac1c6f33145707298c8923cb9048ed80.jpg",
-      "https://images.ingaiasites.com.br/7ec8e1ba1aedfa6565dcf5f7b541694f.jpg",
-      "https://images.ingaiasites.com.br/3e77cee56f0af2083fdd5b58d1333985.jpg",
-      "https://images.ingaiasites.com.br/01c7ab1acb6685251c9b9266f32c6f92.jpg",
-      "https://images.ingaiasites.com.br/77c3c8677ab682dc8f631ce6150ce673.jpg",
-      "https://images.ingaiasites.com.br/4ba2511d42fa532e15d40119c831eeaa.jpg",
-      "https://images.ingaiasites.com.br/6a49bf34a47c3301c7342bcafcc377f6.jpg",
-      "https://images.ingaiasites.com.br/bdbf26a505c7bcd1e203a7ba58922134.jpg"
-    ]
-  },
-  {
-    "id": 167,
     "codigo": "AP1299",
     "nome": "Apartamento no Botafogo",
     "bairro": "Botafogo",
@@ -9375,7 +9322,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 168,
+    "id": 167,
     "codigo": "SA0170",
     "nome": "Conjunto Comercial/sala no Vila Lídia",
     "bairro": "Vila Lídia",
@@ -9416,7 +9363,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 169,
+    "id": 168,
     "codigo": "AP1305",
     "nome": "Apartamento no Cambuí",
     "bairro": "Cambuí",
@@ -9479,7 +9426,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 170,
+    "id": 169,
     "codigo": "AP1306",
     "nome": "Apartamento no Taquaral",
     "bairro": "Taquaral",
@@ -9531,7 +9478,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 171,
+    "id": 170,
     "codigo": "SA0171",
     "nome": "Conjunto Comercial/sala no Cambuí",
     "bairro": "Cambuí",
@@ -9567,7 +9514,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 172,
+    "id": 171,
     "codigo": "AP1308",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9605,7 +9552,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 173,
+    "id": 172,
     "codigo": "AP1307",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9641,7 +9588,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 174,
+    "id": 173,
     "codigo": "AP1309",
     "nome": "Apartamento no Jardim Brasil",
     "bairro": "Jardim Brasil",
@@ -9711,7 +9658,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 175,
+    "id": 174,
     "codigo": "AP1310",
     "nome": "Apartamento no Mansões Santo Antônio",
     "bairro": "Mansões Santo Antônio",
@@ -9745,7 +9692,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 176,
+    "id": 175,
     "codigo": "AP1311",
     "nome": "Apartamento no Bonfim",
     "bairro": "Bonfim",
@@ -9791,7 +9738,7 @@ const IMOVEIS_DATABASE = [
     ]
   },
   {
-    "id": 177,
+    "id": 176,
     "codigo": "AP1312",
     "nome": "Apartamento no Centro",
     "bairro": "Centro",
