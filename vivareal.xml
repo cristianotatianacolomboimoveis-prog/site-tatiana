@@ -557,7 +557,7 @@
         <Bathrooms>2</Bathrooms>
         <Suites>1</Suites>
         <Garage>1</Garage>
-        <Description><![CDATA[Apartamento para venda ou locação reformado com 61m², apresentando 2 dormitórios, sendo 1 suíte e banheiro social em layout moderno. Este imóvel pronto para morar destaca-se pela sala integrada e cozinha com ilha, otimizando o conceito de apartamento garden ou living ampliado. Possui sacada, infraestrutura para ar-condicionado e 1 vaga de garagem coberta em localização privilegiada. Excelente oportunidade de investimento imobiliário para quem busca acabamento de alto padrão, funcionalidade e comprar apartamento novo com design contemporâneo.]]></Description>
+        <Description><![CDATA[Apartamento reformado com 61m², apresentando 2 dormitórios, sendo 1 suíte e banheiro social em layout moderno. Este imóvel pronto para morar destaca-se pela sala integrada e cozinha com ilha, otimizando o conceito de apartamento garden ou living ampliado. Possui sacada, infraestrutura para ar-condicionado e 1 vaga de garagem coberta em localização privilegiada. Excelente oportunidade de investimento imobiliário para quem busca acabamento de alto padrão, funcionalidade e comprar apartamento novo com design contemporâneo. Oportunidade para investidor, o imóvel está alugado.]]></Description>
                 <Features>
           <Feature>Armários Planejados</Feature>
           <Feature>Varanda / Terraço</Feature>
@@ -1663,62 +1663,83 @@
     <Listing>
       <ListingID>27</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
-      <TransactionType>For Rent</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0521</DetailViewUrl>
+      <TransactionType>For Sale</TransactionType>
+      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=PH0001</DetailViewUrl>
             <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/XE7a0oqjDC5u9DjweBwDaYAzqO8T2nE5.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/LT1pCNW2KMrpa0ZhIDMF4QojU2eVTWTN.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/MSZ0rz0G9Fet9IigacQKdinq8PQB01Iv.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/3utMsndqtvomY5xT3uDwGJrvXJ6pAhEm.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/WGhESWrkw8mfsPUPKw4okXkIbvrioj7f.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/1kvoYS6rRBCqNPsx1Utre3oCR9YSaKp4.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/BmPuLdQqETFl3W0sGzBm4NwxzZlS5nFO.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/QYlhBtoA7BI2uKNVXzWD3GQGARFyKqzG.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/iJBItx5fZcwW02SbXQEfDGv1JN2Gukor.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/y1a3tU5ntL0Z9OBlM1kqkQMV0UUyihXt.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/066bmtCCIGKr8GPalVOjCGNgh3rIRMeE.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/q1qc3ohqcFLArZalpgSFMZ9K6FtqN4Vz.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/2IjtJyjtn1hE62Uma42KikH7B5xuT6zG.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/6lBRFrVcYGheaPaGDBuFrbKLJBfFHotj.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/nvAZuiMTGNUH7dDELwPTW9wOqDIJFFhj.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/N5o4KpFEKf4yR85UXBtnfX8sOseX6oJp.jpg</Item>
-        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/j2kGO1bTfNppWnIDhCeYqWWKIyR3WwWJ.jpg</Item>
-        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/Lrzhn7zYwnTL6ywOPS4ah9EDMxEM89Pa.jpg</Item>
-        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/7sD1QCWgbZGfAsFaDi11vEu46s09WtVa.jpg</Item>
-        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/orWcX6WE08nmoziWLghX1rEoekvmPnqV.jpg</Item>
-        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/iourWZHvRh8gDFHsNa3uzQm9cD1pKNTs.jpg</Item>
-        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/o6ZZU6zYLtjZ3LdMMUGVzjsAbF7Qiyb2.jpg</Item>
-        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/KCxcvH7gjYTfsr7bur0DQjed7rAqIc0z.jpg</Item>
-        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/aCKRM2vuOsJRQaAZXVS4bmgPo3zrrN0O.jpg</Item>
-        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/G90PnI3R56NygEOE4adYmiZmCLBWulDK.jpg</Item>
-        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/A2qRopmOuaeoLA1pifwYNu9vRy7DCvOc.jpg</Item>
-        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/vfF4ce4FDteATYxzfxnwy2ZLWXRaFL2f.jpg</Item>
-        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/f10mnJTeVv0MpYsGCmNBIpcjru2eVJoh.jpg</Item>
-        <Item medium="image" caption="Foto 29">https://images.ingaiasites.com.br/B9SwPZZ8Nt4c0vq1OqSnHIVJYS2kjunQ.jpg</Item>
-        <Item medium="image" caption="Foto 30">https://images.ingaiasites.com.br/fOjYtsbKGphu7nf6uXVyury5gfcYzpbP.jpg</Item>
-        <Item medium="image" caption="Foto 31">https://images.ingaiasites.com.br/ovJkHw9BV0nquNhuEK3f5xi7ROKdjS71.jpg</Item>
-        <Item medium="image" caption="Foto 32">https://images.ingaiasites.com.br/4oK3auQk5krZ1OMlMMN6sEOLLIXU8MmL.jpg</Item>
-        <Item medium="image" caption="Foto 33">https://images.ingaiasites.com.br/GHcc4qMeGIQIJCYMIZJKp2mjb9N4PCjb.jpg</Item>
-        <Item medium="image" caption="Foto 34">https://images.ingaiasites.com.br/GPLX8wmIhfTAnW1kh9HsHGdIdSldLrfa.jpg</Item>
-        <Item medium="image" caption="Foto 35">https://images.ingaiasites.com.br/ODc0gnNc4CxZuNX2KECqK52cc1GiQUJR.jpg</Item>
+        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/3dd0684f96b88c65d2855a40a4a1c6a2.jpg</Item>
+        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/6b2cd1835067b520536249c626b57f6d.jpg</Item>
+        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/d9fa210111f9a511a8627b270e81cdda.jpg</Item>
+        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/edd19a2f287a5c10b39a2471082f3de9.jpg</Item>
+        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/70e4359c60472c45dff57ca9aee8d757.jpg</Item>
+        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/c1402ee245bfbd638bc27c2e60219f7b.jpg</Item>
+        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/4ff155baedefb1f292332098302c49fb.jpg</Item>
+        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/6c7eb43897f28ab32de768f75d7bd403.jpg</Item>
+        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/d5b6fde8e364682771a37837b8c417ca.jpg</Item>
+        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/54a2ce9f7265f2beeadea9d9a6f2cc7e.jpg</Item>
+        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/1cdeca31208d546ec089b5f8d4cf3dbd.jpg</Item>
+        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/56e85f42a17c67ca32f568c4aa21f294.jpg</Item>
+        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/76f1196f6e2af5ee4f07878c7c6f1fe6.jpg</Item>
+        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/52788014e50a75cf2c2d2c8a0b0a8c6b.jpg</Item>
+        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/003442026ba5109e171f2b5bb2f74bdb.jpg</Item>
+        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/65d7742790e37f67fa07fd8fe46354e3.jpg</Item>
+        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/0a6ec3c992f4ff45815851a2297d9d39.jpg</Item>
+        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/7661b4d84eb18bd722a76bdd7f2af350.jpg</Item>
+        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/b4bb7116b1bf80e8c36a6959f46f233e.jpg</Item>
+        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/e5aabbbd1a0b12f80821d241c9fff606.jpg</Item>
+        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/418986721a5385e7043d44d6d91a54c3.jpg</Item>
+        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/c60ca88c81a1dc32f9cd6977ea9bcaab.jpg</Item>
+        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/dc1a5c5cabf24a1f12b9d9571ac46241.jpg</Item>
+        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/3bc8930e6ee4ad5cd8110026639a6c18.jpg</Item>
+        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/1371fef8cb30b3e0e2e14ccb95f7581d.jpg</Item>
+        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/9348e14eaacce209d0c861be4fcf2a37.jpg</Item>
+        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/11f35fcf0fc38b537dde95c2bf1f154d.jpg</Item>
+        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/6510f085e3f6a0288305bef75c32813c.jpg</Item>
+        <Item medium="image" caption="Foto 29">https://images.ingaiasites.com.br/ffb14b010c87770e19b9abe865674c48.jpg</Item>
+        <Item medium="image" caption="Foto 30">https://images.ingaiasites.com.br/f186e5179c40609fe4b33f4c382ff46e.jpg</Item>
+        <Item medium="image" caption="Foto 31">https://images.ingaiasites.com.br/42ada61c6ca34cd3032fb701f30ba076.jpg</Item>
+        <Item medium="image" caption="Foto 32">https://images.ingaiasites.com.br/1c59f6a170e03d1776c26fafe8e54e73.jpg</Item>
+        <Item medium="image" caption="Foto 33">https://images.ingaiasites.com.br/6d2629c9222669f4dfb25c618e64bf5c.jpg</Item>
+        <Item medium="image" caption="Foto 34">https://images.ingaiasites.com.br/f08cc46b9ec936dff0adb82f2d49eecb.jpg</Item>
+        <Item medium="image" caption="Foto 35">https://images.ingaiasites.com.br/7adedc6cbc4f918e36802f33798a3b09.jpg</Item>
+        <Item medium="image" caption="Foto 36">https://images.ingaiasites.com.br/4210718ad55ef7a3886de35aaa345b4f.jpg</Item>
+        <Item medium="image" caption="Foto 37">https://images.ingaiasites.com.br/aacb89081372e8bf0273d8bd4c44c473.jpg</Item>
+        <Item medium="image" caption="Foto 38">https://images.ingaiasites.com.br/72697051990e1f0304eab1758dd3d6f6.jpg</Item>
+        <Item medium="image" caption="Foto 39">https://images.ingaiasites.com.br/4f32f8609f528c6780d915231f2485a5.jpg</Item>
+        <Item medium="image" caption="Foto 40">https://images.ingaiasites.com.br/529572a38cd1d7cd477779a9b298ebe8.jpg</Item>
+        <Item medium="image" caption="Foto 41">https://images.ingaiasites.com.br/5da3263d2bacb5e8d002304ba2b828e1.jpg</Item>
+        <Item medium="image" caption="Foto 42">https://images.ingaiasites.com.br/e2c97e2e7e7a27ab8d02c15b8aacbf14.jpg</Item>
+        <Item medium="image" caption="Foto 43">https://images.ingaiasites.com.br/8ae7bbc0c01c1253722c583fd3a3ac56.jpg</Item>
+        <Item medium="image" caption="Foto 44">https://images.ingaiasites.com.br/66e4e209ece5729e88f2f61bf3d3e990.jpg</Item>
+        <Item medium="image" caption="Foto 45">https://images.ingaiasites.com.br/2ccbf125bd8d82ca66a3e7f0daaf0bf4.jpg</Item>
+        <Item medium="image" caption="Foto 46">https://images.ingaiasites.com.br/8a968c48d1133496329c0fe6369ef235.jpg</Item>
+        <Item medium="image" caption="Foto 47">https://images.ingaiasites.com.br/a5006017a66c62d1daeb54009661a0f4.jpg</Item>
+        <Item medium="image" caption="Foto 48">https://images.ingaiasites.com.br/4d335575e10d3b66d4b25f5678f15141.jpg</Item>
+        <Item medium="image" caption="Foto 49">https://images.ingaiasites.com.br/55352436ed7f12172c2c06f1d2d048c5.jpg</Item>
+        <Item medium="image" caption="Foto 50">https://images.ingaiasites.com.br/045834cd79e200aaf35ae5e69d438d83.jpg</Item>
+        <Item medium="image" caption="Foto 51">https://images.ingaiasites.com.br/a72a6cb0d9f764d28bebc414a2b8c7cd.jpg</Item>
+        <Item medium="image" caption="Foto 52">https://images.ingaiasites.com.br/827464da0bf50e90682462617c1a36f9.jpg</Item>
+        <Item medium="image" caption="Foto 53">https://images.ingaiasites.com.br/9c62bc9910ee5fd7a9820e8832a8eb65.jpg</Item>
+        <Item medium="image" caption="Foto 54">https://images.ingaiasites.com.br/5ba10b3b9d1f18fa7c2ac475be883cb7.jpg</Item>
       </Media>
       <Details>
         <UsageType>Residential</UsageType>
         <PropertyType>Apartment</PropertyType>
-        <ListPrice>3700</ListPrice>
-        <CondominiumFee>989.52</CondominiumFee>
-        <LivingArea unit="square metres">40</LivingArea>
-        <Bedrooms>1</Bedrooms>
-        <Bathrooms>1</Bathrooms>
-        <Suites>1</Suites>
-        <Garage>1</Garage>
-        <Description><![CDATA[Oportunidade para locação no GR Living Design Cambuí. Apartamento com mobília completa: cozinha planejada com geladeira, micro-ondas, cooktop e forno; mesa com 2 cadeiras; sofá, TV, ar condicionado e cortina na sala; armário com espelho, cama, ar condicionado e cortina no quarto; banheiro com box, gabinete e espelho. Pronto para morar! Condomínio com piscina, fitness, fire square, lavanderia, espaço gourmet e churrasqueira. Wi-Fi nas áreas comuns e serviços pay-per-use. Localização privilegiada. Entre em contato para agendarmos sua visita!]]></Description>
+        <ListPrice>2720000</ListPrice>
+        <CondominiumFee>2340</CondominiumFee>
+        <LivingArea unit="square metres">208</LivingArea>
+        <Bedrooms>3</Bedrooms>
+        <Bathrooms>4</Bathrooms>
+        <Suites>3</Suites>
+        <Garage>4</Garage>
+        <Description><![CDATA[Penthouse com 3 dormitórios, 208 m² - venda por R$ 2.720.000 ou aluguel por R$ 21.040/mês - Cambuí - Campinas/SP. Excelente oportunidade de cobertura penthouse à venda no Bella Vita Cambuí, em Campinas - um imóvel de luxo em localização privilegiada. Esta cobertura exclusiva possui hall privativo, três suítes incluindo uma suíte master de 35m², lavabo, despensa, lavanderia ampla, cozinha planejada, escritório, sacada com churrasqueira e terraço com hidro. São quatro vagas de garagem com depósito de 10m², área privativa de 208,9472m² e área total de 246,4772m². O condomínio oferece portaria 24 horas, piscina, salão de festas, churrasqueira coletiva, playground, pomar, academia Life Fitness, brinquedoteca, sauna e home office. Documentação regularizada e valores sem mobília. Agende sua visita e venha conhecer esta oportunidade única no mercado imobiliário de Campinas!!]]></Description>
                 <Features>
-          <Feature>Ar Condicionado</Feature>
           <Feature>Churrasqueira</Feature>
           <Feature>Piscina</Feature>
+          <Feature>Sauna</Feature>
+          <Feature>Hidromassagem</Feature>
           <Feature>Armários Planejados</Feature>
           <Feature>Área de Serviço</Feature>
+          <Feature>Varanda / Terraço</Feature>
           <Feature>Academia / Fitness</Feature>
         </Features>
       </Details>
@@ -1950,96 +1971,6 @@
     </Listing>
     <Listing>
       <ListingID>31</ListingID>
-      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
-      <TransactionType>For Sale</TransactionType>
-      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=PH0001</DetailViewUrl>
-            <Media>
-        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/3dd0684f96b88c65d2855a40a4a1c6a2.jpg</Item>
-        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/6b2cd1835067b520536249c626b57f6d.jpg</Item>
-        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/d9fa210111f9a511a8627b270e81cdda.jpg</Item>
-        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/edd19a2f287a5c10b39a2471082f3de9.jpg</Item>
-        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/70e4359c60472c45dff57ca9aee8d757.jpg</Item>
-        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/c1402ee245bfbd638bc27c2e60219f7b.jpg</Item>
-        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/4ff155baedefb1f292332098302c49fb.jpg</Item>
-        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/6c7eb43897f28ab32de768f75d7bd403.jpg</Item>
-        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/d5b6fde8e364682771a37837b8c417ca.jpg</Item>
-        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/54a2ce9f7265f2beeadea9d9a6f2cc7e.jpg</Item>
-        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/1cdeca31208d546ec089b5f8d4cf3dbd.jpg</Item>
-        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/56e85f42a17c67ca32f568c4aa21f294.jpg</Item>
-        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/76f1196f6e2af5ee4f07878c7c6f1fe6.jpg</Item>
-        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/52788014e50a75cf2c2d2c8a0b0a8c6b.jpg</Item>
-        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/003442026ba5109e171f2b5bb2f74bdb.jpg</Item>
-        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/65d7742790e37f67fa07fd8fe46354e3.jpg</Item>
-        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/0a6ec3c992f4ff45815851a2297d9d39.jpg</Item>
-        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/7661b4d84eb18bd722a76bdd7f2af350.jpg</Item>
-        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/b4bb7116b1bf80e8c36a6959f46f233e.jpg</Item>
-        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/e5aabbbd1a0b12f80821d241c9fff606.jpg</Item>
-        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/418986721a5385e7043d44d6d91a54c3.jpg</Item>
-        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/c60ca88c81a1dc32f9cd6977ea9bcaab.jpg</Item>
-        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/dc1a5c5cabf24a1f12b9d9571ac46241.jpg</Item>
-        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/3bc8930e6ee4ad5cd8110026639a6c18.jpg</Item>
-        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/1371fef8cb30b3e0e2e14ccb95f7581d.jpg</Item>
-        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/9348e14eaacce209d0c861be4fcf2a37.jpg</Item>
-        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/11f35fcf0fc38b537dde95c2bf1f154d.jpg</Item>
-        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/6510f085e3f6a0288305bef75c32813c.jpg</Item>
-        <Item medium="image" caption="Foto 29">https://images.ingaiasites.com.br/ffb14b010c87770e19b9abe865674c48.jpg</Item>
-        <Item medium="image" caption="Foto 30">https://images.ingaiasites.com.br/f186e5179c40609fe4b33f4c382ff46e.jpg</Item>
-        <Item medium="image" caption="Foto 31">https://images.ingaiasites.com.br/42ada61c6ca34cd3032fb701f30ba076.jpg</Item>
-        <Item medium="image" caption="Foto 32">https://images.ingaiasites.com.br/1c59f6a170e03d1776c26fafe8e54e73.jpg</Item>
-        <Item medium="image" caption="Foto 33">https://images.ingaiasites.com.br/6d2629c9222669f4dfb25c618e64bf5c.jpg</Item>
-        <Item medium="image" caption="Foto 34">https://images.ingaiasites.com.br/f08cc46b9ec936dff0adb82f2d49eecb.jpg</Item>
-        <Item medium="image" caption="Foto 35">https://images.ingaiasites.com.br/7adedc6cbc4f918e36802f33798a3b09.jpg</Item>
-        <Item medium="image" caption="Foto 36">https://images.ingaiasites.com.br/4210718ad55ef7a3886de35aaa345b4f.jpg</Item>
-        <Item medium="image" caption="Foto 37">https://images.ingaiasites.com.br/aacb89081372e8bf0273d8bd4c44c473.jpg</Item>
-        <Item medium="image" caption="Foto 38">https://images.ingaiasites.com.br/72697051990e1f0304eab1758dd3d6f6.jpg</Item>
-        <Item medium="image" caption="Foto 39">https://images.ingaiasites.com.br/4f32f8609f528c6780d915231f2485a5.jpg</Item>
-        <Item medium="image" caption="Foto 40">https://images.ingaiasites.com.br/529572a38cd1d7cd477779a9b298ebe8.jpg</Item>
-        <Item medium="image" caption="Foto 41">https://images.ingaiasites.com.br/5da3263d2bacb5e8d002304ba2b828e1.jpg</Item>
-        <Item medium="image" caption="Foto 42">https://images.ingaiasites.com.br/e2c97e2e7e7a27ab8d02c15b8aacbf14.jpg</Item>
-        <Item medium="image" caption="Foto 43">https://images.ingaiasites.com.br/8ae7bbc0c01c1253722c583fd3a3ac56.jpg</Item>
-        <Item medium="image" caption="Foto 44">https://images.ingaiasites.com.br/66e4e209ece5729e88f2f61bf3d3e990.jpg</Item>
-        <Item medium="image" caption="Foto 45">https://images.ingaiasites.com.br/2ccbf125bd8d82ca66a3e7f0daaf0bf4.jpg</Item>
-        <Item medium="image" caption="Foto 46">https://images.ingaiasites.com.br/8a968c48d1133496329c0fe6369ef235.jpg</Item>
-        <Item medium="image" caption="Foto 47">https://images.ingaiasites.com.br/a5006017a66c62d1daeb54009661a0f4.jpg</Item>
-        <Item medium="image" caption="Foto 48">https://images.ingaiasites.com.br/4d335575e10d3b66d4b25f5678f15141.jpg</Item>
-        <Item medium="image" caption="Foto 49">https://images.ingaiasites.com.br/55352436ed7f12172c2c06f1d2d048c5.jpg</Item>
-        <Item medium="image" caption="Foto 50">https://images.ingaiasites.com.br/045834cd79e200aaf35ae5e69d438d83.jpg</Item>
-        <Item medium="image" caption="Foto 51">https://images.ingaiasites.com.br/a72a6cb0d9f764d28bebc414a2b8c7cd.jpg</Item>
-        <Item medium="image" caption="Foto 52">https://images.ingaiasites.com.br/827464da0bf50e90682462617c1a36f9.jpg</Item>
-        <Item medium="image" caption="Foto 53">https://images.ingaiasites.com.br/9c62bc9910ee5fd7a9820e8832a8eb65.jpg</Item>
-        <Item medium="image" caption="Foto 54">https://images.ingaiasites.com.br/5ba10b3b9d1f18fa7c2ac475be883cb7.jpg</Item>
-      </Media>
-      <Details>
-        <UsageType>Residential</UsageType>
-        <PropertyType>Apartment</PropertyType>
-        <ListPrice>2720000</ListPrice>
-        <CondominiumFee>2340</CondominiumFee>
-        <LivingArea unit="square metres">208</LivingArea>
-        <Bedrooms>3</Bedrooms>
-        <Bathrooms>4</Bathrooms>
-        <Suites>3</Suites>
-        <Garage>4</Garage>
-        <Description><![CDATA[Penthouse com 3 dormitórios, 208 m² - venda por R$ 2.720.000 ou aluguel por R$ 21.040/mês - Cambuí - Campinas/SP. Excelente oportunidade de cobertura penthouse à venda no Bella Vita Cambuí, em Campinas - um imóvel de luxo em localização privilegiada. Esta cobertura exclusiva possui hall privativo, três suítes incluindo uma suíte master de 35m², lavabo, despensa, lavanderia ampla, cozinha planejada, escritório, sacada com churrasqueira e terraço com hidro. São quatro vagas de garagem com depósito de 10m², área privativa de 208,9472m² e área total de 246,4772m². O condomínio oferece portaria 24 horas, piscina, salão de festas, churrasqueira coletiva, playground, pomar, academia Life Fitness, brinquedoteca, sauna e home office. Documentação regularizada e valores sem mobília. Agende sua visita e venha conhecer esta oportunidade única no mercado imobiliário de Campinas!!]]></Description>
-                <Features>
-          <Feature>Churrasqueira</Feature>
-          <Feature>Piscina</Feature>
-          <Feature>Sauna</Feature>
-          <Feature>Hidromassagem</Feature>
-          <Feature>Armários Planejados</Feature>
-          <Feature>Área de Serviço</Feature>
-          <Feature>Varanda / Terraço</Feature>
-          <Feature>Academia / Fitness</Feature>
-        </Features>
-      </Details>
-      <Location>
-        <Country>Brasil</Country>
-        <State>São Paulo</State>
-        <City>Campinas</City>
-        <Neighborhood>Cambuí</Neighborhood>
-      </Location>
-    </Listing>
-    <Listing>
-      <ListingID>32</ListingID>
       <Title><![CDATA[Apartamento no Fazenda São Quirino - Alto Padrão no Fazenda São Quirino]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=CO0028</DetailViewUrl>
@@ -2125,7 +2056,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>33</ListingID>
+      <ListingID>32</ListingID>
       <Title><![CDATA[Apartamento no Taquaral - Alto Padrão no Taquaral]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0663</DetailViewUrl>
@@ -2206,7 +2137,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>34</ListingID>
+      <ListingID>33</ListingID>
       <Title><![CDATA[Conjunto Comercial/sala no Centro - Alto Padrão no Centro]]></Title>
       <TransactionType>For Rent</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=SA0087</DetailViewUrl>
@@ -2249,7 +2180,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>35</ListingID>
+      <ListingID>34</ListingID>
       <Title><![CDATA[Apartamento no Ponte Preta - Alto Padrão no Ponte Preta]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0694</DetailViewUrl>
@@ -2313,7 +2244,7 @@
       </Location>
     </Listing>
     <Listing>
-      <ListingID>36</ListingID>
+      <ListingID>35</ListingID>
       <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
       <TransactionType>For Sale</TransactionType>
       <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0704</DetailViewUrl>
@@ -2385,6 +2316,75 @@
           <Feature>Academia / Fitness</Feature>
           <Feature>Quintal Integrado</Feature>
           <Feature>Hidromassagem</Feature>
+        </Features>
+      </Details>
+      <Location>
+        <Country>Brasil</Country>
+        <State>São Paulo</State>
+        <City>Campinas</City>
+        <Neighborhood>Cambuí</Neighborhood>
+      </Location>
+    </Listing>
+    <Listing>
+      <ListingID>36</ListingID>
+      <Title><![CDATA[Apartamento no Cambuí - Alto Padrão no Cambuí]]></Title>
+      <TransactionType>For Rent</TransactionType>
+      <DetailViewUrl>https://www.tatianacolomboimoveis.com.br/detalhes.html?ref=AP0521</DetailViewUrl>
+            <Media>
+        <Item medium="image" caption="Foto 1">https://images.ingaiasites.com.br/XE7a0oqjDC5u9DjweBwDaYAzqO8T2nE5.jpg</Item>
+        <Item medium="image" caption="Foto 2">https://images.ingaiasites.com.br/LT1pCNW2KMrpa0ZhIDMF4QojU2eVTWTN.jpg</Item>
+        <Item medium="image" caption="Foto 3">https://images.ingaiasites.com.br/MSZ0rz0G9Fet9IigacQKdinq8PQB01Iv.jpg</Item>
+        <Item medium="image" caption="Foto 4">https://images.ingaiasites.com.br/3utMsndqtvomY5xT3uDwGJrvXJ6pAhEm.jpg</Item>
+        <Item medium="image" caption="Foto 5">https://images.ingaiasites.com.br/WGhESWrkw8mfsPUPKw4okXkIbvrioj7f.jpg</Item>
+        <Item medium="image" caption="Foto 6">https://images.ingaiasites.com.br/1kvoYS6rRBCqNPsx1Utre3oCR9YSaKp4.jpg</Item>
+        <Item medium="image" caption="Foto 7">https://images.ingaiasites.com.br/BmPuLdQqETFl3W0sGzBm4NwxzZlS5nFO.jpg</Item>
+        <Item medium="image" caption="Foto 8">https://images.ingaiasites.com.br/QYlhBtoA7BI2uKNVXzWD3GQGARFyKqzG.jpg</Item>
+        <Item medium="image" caption="Foto 9">https://images.ingaiasites.com.br/iJBItx5fZcwW02SbXQEfDGv1JN2Gukor.jpg</Item>
+        <Item medium="image" caption="Foto 10">https://images.ingaiasites.com.br/y1a3tU5ntL0Z9OBlM1kqkQMV0UUyihXt.jpg</Item>
+        <Item medium="image" caption="Foto 11">https://images.ingaiasites.com.br/066bmtCCIGKr8GPalVOjCGNgh3rIRMeE.jpg</Item>
+        <Item medium="image" caption="Foto 12">https://images.ingaiasites.com.br/q1qc3ohqcFLArZalpgSFMZ9K6FtqN4Vz.jpg</Item>
+        <Item medium="image" caption="Foto 13">https://images.ingaiasites.com.br/2IjtJyjtn1hE62Uma42KikH7B5xuT6zG.jpg</Item>
+        <Item medium="image" caption="Foto 14">https://images.ingaiasites.com.br/6lBRFrVcYGheaPaGDBuFrbKLJBfFHotj.jpg</Item>
+        <Item medium="image" caption="Foto 15">https://images.ingaiasites.com.br/nvAZuiMTGNUH7dDELwPTW9wOqDIJFFhj.jpg</Item>
+        <Item medium="image" caption="Foto 16">https://images.ingaiasites.com.br/N5o4KpFEKf4yR85UXBtnfX8sOseX6oJp.jpg</Item>
+        <Item medium="image" caption="Foto 17">https://images.ingaiasites.com.br/j2kGO1bTfNppWnIDhCeYqWWKIyR3WwWJ.jpg</Item>
+        <Item medium="image" caption="Foto 18">https://images.ingaiasites.com.br/Lrzhn7zYwnTL6ywOPS4ah9EDMxEM89Pa.jpg</Item>
+        <Item medium="image" caption="Foto 19">https://images.ingaiasites.com.br/7sD1QCWgbZGfAsFaDi11vEu46s09WtVa.jpg</Item>
+        <Item medium="image" caption="Foto 20">https://images.ingaiasites.com.br/orWcX6WE08nmoziWLghX1rEoekvmPnqV.jpg</Item>
+        <Item medium="image" caption="Foto 21">https://images.ingaiasites.com.br/iourWZHvRh8gDFHsNa3uzQm9cD1pKNTs.jpg</Item>
+        <Item medium="image" caption="Foto 22">https://images.ingaiasites.com.br/o6ZZU6zYLtjZ3LdMMUGVzjsAbF7Qiyb2.jpg</Item>
+        <Item medium="image" caption="Foto 23">https://images.ingaiasites.com.br/KCxcvH7gjYTfsr7bur0DQjed7rAqIc0z.jpg</Item>
+        <Item medium="image" caption="Foto 24">https://images.ingaiasites.com.br/aCKRM2vuOsJRQaAZXVS4bmgPo3zrrN0O.jpg</Item>
+        <Item medium="image" caption="Foto 25">https://images.ingaiasites.com.br/G90PnI3R56NygEOE4adYmiZmCLBWulDK.jpg</Item>
+        <Item medium="image" caption="Foto 26">https://images.ingaiasites.com.br/A2qRopmOuaeoLA1pifwYNu9vRy7DCvOc.jpg</Item>
+        <Item medium="image" caption="Foto 27">https://images.ingaiasites.com.br/vfF4ce4FDteATYxzfxnwy2ZLWXRaFL2f.jpg</Item>
+        <Item medium="image" caption="Foto 28">https://images.ingaiasites.com.br/f10mnJTeVv0MpYsGCmNBIpcjru2eVJoh.jpg</Item>
+        <Item medium="image" caption="Foto 29">https://images.ingaiasites.com.br/B9SwPZZ8Nt4c0vq1OqSnHIVJYS2kjunQ.jpg</Item>
+        <Item medium="image" caption="Foto 30">https://images.ingaiasites.com.br/fOjYtsbKGphu7nf6uXVyury5gfcYzpbP.jpg</Item>
+        <Item medium="image" caption="Foto 31">https://images.ingaiasites.com.br/ovJkHw9BV0nquNhuEK3f5xi7ROKdjS71.jpg</Item>
+        <Item medium="image" caption="Foto 32">https://images.ingaiasites.com.br/4oK3auQk5krZ1OMlMMN6sEOLLIXU8MmL.jpg</Item>
+        <Item medium="image" caption="Foto 33">https://images.ingaiasites.com.br/GHcc4qMeGIQIJCYMIZJKp2mjb9N4PCjb.jpg</Item>
+        <Item medium="image" caption="Foto 34">https://images.ingaiasites.com.br/GPLX8wmIhfTAnW1kh9HsHGdIdSldLrfa.jpg</Item>
+        <Item medium="image" caption="Foto 35">https://images.ingaiasites.com.br/ODc0gnNc4CxZuNX2KECqK52cc1GiQUJR.jpg</Item>
+      </Media>
+      <Details>
+        <UsageType>Residential</UsageType>
+        <PropertyType>Apartment</PropertyType>
+        <ListPrice>3700</ListPrice>
+        <CondominiumFee>989.52</CondominiumFee>
+        <LivingArea unit="square metres">40</LivingArea>
+        <Bedrooms>1</Bedrooms>
+        <Bathrooms>1</Bathrooms>
+        <Suites>1</Suites>
+        <Garage>1</Garage>
+        <Description><![CDATA[Oportunidade para locação no GR Living Design Cambuí. Apartamento com mobília completa: cozinha planejada com geladeira, micro-ondas, cooktop e forno; mesa com 2 cadeiras; sofá, TV, ar condicionado e cortina na sala; armário com espelho, cama, ar condicionado e cortina no quarto; banheiro com box, gabinete e espelho. Pronto para morar! Condomínio com piscina, fitness, fire square, lavanderia, espaço gourmet e churrasqueira. Wi-Fi nas áreas comuns e serviços pay-per-use. Localização privilegiada. Entre em contato para agendarmos sua visita!]]></Description>
+                <Features>
+          <Feature>Ar Condicionado</Feature>
+          <Feature>Churrasqueira</Feature>
+          <Feature>Piscina</Feature>
+          <Feature>Armários Planejados</Feature>
+          <Feature>Área de Serviço</Feature>
+          <Feature>Academia / Fitness</Feature>
         </Features>
       </Details>
       <Location>
