@@ -1,7 +1,7 @@
 /* ==========================================================================
    TATIANA COLOMBO CONSULTORIA IMOBILIÁRIA - BANCO DE DADOS DE IMÓVEIS (JS)
    Sincronizado automaticamente via Kenlo / inGaia CRM (ValueGaia Feed)
-   Data de Atualização: 27/12/2026 15:49:58
+   Data de Atualização: 28/12/2026 19:42:19
    ========================================================================== */
 
 const IMOVEIS_DATABASE = [
@@ -6883,7 +6883,7 @@ const IMOVEIS_DATABASE = [
     "vagas": 0,
     "area": 267,
     "tag": "Oportunidade",
-    "desc": "Residencial Vista Campinas. Terreno à venda, 267 m² por R$ 550.000 - Residencial Jatibela - Campinas/SP. Condomínio com grande área verde, clube exclusivo com espaço de lazer completo com piscina, academia, quadras, playground e áreas de convivência para você e toda sua família! Ótima localização ao lado da Rodovia Dom Pedro, próximo de Shoppings como o Galleria e Iguatemi Campinas. Agenda sua visita e venha conhecer!",
+    "desc": "Residencial Vista Campinas. Terreno �� venda, 267 m² por R$ 550.000 - Residencial Jatibela - Campinas/SP. Condomínio com grande área verde, clube exclusivo com espaço de lazer completo com piscina, academia, quadras, playground e áreas de convivência para você e toda sua família! Ótima localização ao lado da Rodovia Dom Pedro, próximo de Shoppings como o Galleria e Iguatemi Campinas. Agenda sua visita e venha conhecer!",
     "diferenciais": [
       "Academia / Fitness",
       "Quadra Esportiva"
